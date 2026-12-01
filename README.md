@@ -10,7 +10,7 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/latest"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/latest"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.4/PCF-Translator-1.3.4-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.4/PCF-Translator-Setup-1.3.4.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
@@ -35,12 +35,12 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 ## 📥 Install in 3 steps
 
-**1. Download** the newest version from **[Releases](https://github.com/pcf-ignis/pcf-translator-releases/releases/latest)**:
+**1. Download** the installer for your computer. Click the button at the top, or the file name below:
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (any) | `PCF-Translator-…-universal.pkg` |
-| 🪟 Windows 10 / 11 | `PCF-Translator-Setup-….exe` |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.4-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.4/PCF-Translator-1.3.4-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.4.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.4/PCF-Translator-Setup-1.3.4.exe) |
 
 **2. Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
