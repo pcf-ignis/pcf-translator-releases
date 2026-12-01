@@ -111,6 +111,163 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 
 ---
 
+## 🔧 Under the hood
+
+<sub><b>For those who want to know more about the technical side of the app.</b> You don’t need any of this to use PCF Translator. Click a topic to open it.</sub>
+
+<details>
+<summary><b>🎧 How a lecture becomes text</b></summary>
+
+<br>
+
+<p align="center">🎙️ Microphone → 💻 PCF Translator → ☁️ Listening service → 📝 Text → 🌍 Translator → 💾 Your computer</p>
+
+1. The app listens to your microphone and **streams the sound live** over a secure connection to the listening service you chose (AssemblyAI or Speechmatics).
+2. The service sends text back within about a second, word by word. When the professor pauses or ends a sentence, the app closes the line.
+3. Each finished line goes to the **translator**, and the English appears beside it.
+4. Everything is written to your computer **as it happens**, so a crash or a lost connection doesn’t lose the lecture. The sound is also saved as an `.m4a` recording.
+
+Your permanent keys never leave your computer. The app’s window only ever receives a **temporary key that expires after a minute**.
+
+</details>
+
+<details>
+<summary><b>🗣️ The two listening services (ASR): AssemblyAI STT-3.7 and Speechmatics Melia 1</b></summary>
+
+<br>
+
+**ASR** (automatic speech recognition) is the technology that turns speech into text. The app works with two ASR services. Each person uses their own account and key.
+
+| | **AssemblyAI STT-3.7** ⭐ recommended | **Speechmatics Melia 1** 💰 cheapest |
+|---|---|---|
+| Price | US$0.30 per hour | US$0.20 per hour |
+| Free credit | US$50, once (about 160 hours) | US$100 for 12 months (about 500 hours) |
+| Languages | 32, switching mid-lecture | 55+, switching by itself |
+| “Words to listen for” list | ✅ Yes: names, Latin phrases, technical terms | ❌ Not yet |
+| AI translator (Qwen) | ✅ Same account pays for it | Needs an AssemblyAI account too |
+| Re-transcribing a recording | ✅ Universal-3.5 Pro, about $0.21/hour | ✅ Melia 1, about $0.13/hour |
+
+**Which one?**
+- **AssemblyAI STT-3.7** is the default. It handles Italian lectures with Latin quotations well, and its word list helps with names and theology terms.
+- **Speechmatics Melia 1** costs less and covers more languages. It's a good choice if you don't need the word list or the Qwen translator.
+- An older engine, **Universal-3.6 Pro** ($0.45/hour), is still available under *Settings → Listening details*. It's the only one with an *Accuracy or speed* setting.
+
+**Settings that make the biggest difference** (*Settings → Listening details*):
+- **Lecture language:** *Auto* follows a professor who switches between Italian, Latin and English. If the room is noisy, pick the main language; recognition gets more accurate.
+- **The microphone is far from the lecturer:** turns off the “video call” noise filters that can thin out a distant voice.
+- **Names and special words:** a short list of rare words, like names or Latin terms, works better than a long list of ordinary ones. You can also set words **per course** under *Listening help for each course*.
+- **Pause before a new line** and **How long a line is** control how the text is split into lines.
+
+> 💡 A microphone close to the professor (USB, clip-on, or a phone used as a microphone) improves accuracy more than any setting.
+
+</details>
+
+<details>
+<summary><b>🌍 Translation: Google Translate or Qwen</b></summary>
+
+<br>
+
+| | **Google Translate** | **Qwen** (AI translator) |
+|---|---|---|
+| Cost | Free | About 1–2 US cents per lecture |
+| Account | None | AssemblyAI account with credit (paid account) |
+| Style | Quick and literal, line by line | An AI model: usually more natural wording |
+
+Whichever you choose, **the other stands by as a backup**. If one stops working (Google busy, credit used up), the app switches by itself, so every line still gets translated.
+
+</details>
+
+<details>
+<summary><b>🧠 The AI study features: Gemini, and a free backup</b></summary>
+
+<br>
+
+Summaries, flashcards, *Ask AI*, *The week in review* and *Course by course* are written by **Google Gemini**, using **your own free key** from Google AI Studio. Each person has their own free allowance, and it resets every day at midnight California time.
+
+| Model | Free use per day (approx.) | Good for |
+|---|---|---|
+| **Gemini Flash-Lite** (default) | about 500 requests | Everyday summaries and questions |
+| **Gemini Flash** | about 20 requests | Harder questions, when you want the smartest answer |
+
+<sub>Google changes these numbers from time to time; your exact limits are shown in Google AI Studio.</sub>
+
+- **When Gemini is busy** (“high demand”), the app tries other Gemini models first.
+- **If none can answer,** the app can hand over to a **free Mistral backup**, which you set up once in 3 steps. Note that on Mistral’s free plan, what you send may be used to improve its models.
+- **While the app is idle,** it summarises lectures that don’t have a summary yet. This background work is limited to 25 requests a day and always uses Flash-Lite, so most of your allowance stays for you.
+- **Advanced users** can choose another AI service under *Settings → Advanced → Other AI services*: OpenAI, Anthropic Claude, Mistral, or any service with an OpenAI-style API. That includes a model running on your own computer with Ollama or LM Studio.
+
+</details>
+
+<details>
+<summary><b>💾 Where your data lives</b></summary>
+
+<br>
+
+| What | Where |
+|---|---|
+| Transcripts, recordings, notes, summaries | **Documents → Lecture Transcripts**, one folder per course and day. You can change it in Settings. |
+| Settings and usage counts | Mac: `~/Library/Application Support/PCF Translator` · Windows: `%APPDATA%\PCF Translator` |
+| Your keys | Mac: **Keychain** (encrypted) · Windows: encrypted with your Windows login |
+| Deleted lectures | **Recently deleted** (in Transcripts) for 30 days, then removed for good |
+
+**What goes online, and to whom:**
+- **The lecture sound** goes to your listening service.
+- **The text lines** go to your translator.
+- **The transcript** goes to Gemini (or your backup), but only when you use an AI feature.
+
+Nothing is sent to the app’s makers. There’s no account, tracking or advertising.
+
+</details>
+
+<details>
+<summary><b>💵 What it costs, at a glance</b></summary>
+
+<br>
+
+| Item | Cost |
+|---|---|
+| The app | Free |
+| Listening | US$0.30/hour (AssemblyAI) or US$0.20/hour (Speechmatics), after the free credit |
+| Translation | Free (Google) or about 1–2 cents per lecture (Qwen) |
+| Summaries and Ask AI | Free with your Gemini key, within Google’s daily allowance |
+| Re-transcribing a recording | About US$0.13–0.21 per hour |
+
+The app **counts what you spend** and warns you before your credit runs out. See *Settings → AssemblyAI credit*.
+
+</details>
+
+<details>
+<summary><b>🔄 Updates and security</b></summary>
+
+<br>
+
+- **Checking for updates:** once a day, the app asks this GitHub page whether there's a newer version. Nothing personal is sent.
+- **Windows:** downloads only the parts that changed, then asks to restart.
+- **Mac:** downloads the new installer, **checks it against the fingerprint (checksum) published here**, and opens it only if they match.
+- **The installers aren't signed** with a paid Apple or Microsoft certificate. That's why your computer asks once whether you trust the app (see *If your computer blocks the installer* above).
+- **The app is open source** under the MIT License.
+
+</details>
+
+<details>
+<summary><b>📖 Words you may come across</b></summary>
+
+<br>
+
+| Word | Meaning |
+|---|---|
+| **ASR** | Automatic speech recognition: turning speech into text |
+| **API key** | A long password that lets the app use a service on your account. Keep it private. |
+| **Credit** | Prepaid money on a service account; the app uses it per hour or per request |
+| **Model** | A specific version of an AI, for example *STT-3.7* or *Gemini Flash-Lite* |
+| **Token** | A small piece of text (about ¾ of a word) that AI services count to measure use |
+| **Streaming** | Sending the sound live, bit by bit, instead of as one file at the end |
+| **Code-switching** | A speaker changing language mid-sentence, as when an Italian lecture quotes Latin |
+
+</details>
+
+---
+
 <div align="center">
 <sub>Free software under the MIT License</sub>
 </div>
