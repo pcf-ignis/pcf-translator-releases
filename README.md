@@ -250,6 +250,42 @@ The app **counts what you spend** and warns you before your credit runs out. See
 </details>
 
 <details>
+<summary><b>🖥️ How the app is built (Electron), and phones in the future</b></summary>
+
+<br>
+
+**What Electron is.** PCF Translator is built with **Electron**, a toolkit that packs a web browser engine (Chromium) and a small program engine (Node.js) into one ordinary desktop app. Visual Studio Code, Slack and Discord are built the same way. The app is, in effect, a private web page running on your own computer.
+
+| Part | What it does |
+|---|---|
+| **Window** | The screen you see. It is a web page (buttons, transcript, calendar) shown inside the app. |
+| **Local helper** | A small server that runs quietly inside the app. It records, talks to the listening and translation services, and saves your files. |
+| **Main program** | Opens the window, adds the menus, and checks for updates. |
+
+**Why Electron was chosen**
+- **One code base, two computers.** The same app runs on Mac and Windows, so both get new features at the same time.
+- **The microphone and the files** are handled by the same tools on both systems.
+- **Automatic updates** are part of the toolkit (see *Updates and security* below).
+- The installers include everything needed, including the audio tool **FFmpeg**, so there is nothing else to install.
+
+**The builds**
+- **Mac:** one **universal** installer (`.pkg`) that works on both Apple Silicon and Intel Macs.
+- **Windows:** one installer (`.exe`) for 64-bit Windows. It installs for your own user account and doesn’t need an administrator password.
+- **Trade-off:** an Electron app is bigger than a pure native one (the installers are about 140 MB for Windows and 265 MB for Mac), because it carries its own browser engine.
+
+**Could it come to iPhone, iPad and Android?** Possibly, but it is **not planned or promised**. Here is the honest picture:
+
+- **Electron can’t run on phones.** It only exists for desktop computers, so a phone version would need a different wrapper, not just a new installer.
+- **The window can be reused.** Because the screen is a web page, most of it could be shown on a phone, either as an installable web app or inside an app wrapper. A phone microphone can stream sound in the same way a laptop does.
+- **The local helper cannot be reused as it is.** Its work (talking to the services, saving files, keeping keys safe) would have to be rewritten to run on the phone itself, or moved to an online service. A phone also limits how long an app can keep recording in the background, which matters for a two-hour lecture.
+- **Keys and privacy.** Today your keys stay on your computer. A phone version would have to keep that promise, using the phone’s secure storage.
+- **Publishing costs money and time.** The Apple App Store needs a paid developer account (about US$99 a year) and a review, and Google Play needs a one-time fee (about US$25). Until then, your friends can use the Mac or Windows app.
+
+In short: the desktop app is the foundation, the design makes a phone version **possible**, and a lecture-length recording on a phone is the part that needs the most care.
+
+</details>
+
+<details>
 <summary><b>📖 Words you may come across</b></summary>
 
 <br>
@@ -261,6 +297,7 @@ The app **counts what you spend** and warns you before your credit runs out. See
 | **Credit** | Prepaid money on a service account; the app uses it per hour or per request |
 | **Model** | A specific version of an AI, for example *STT-3.7* or *Gemini Flash-Lite* |
 | **Token** | A small piece of text (about ¾ of a word) that AI services count to measure use |
+| **Electron** | A toolkit that turns a web page into a desktop app for Mac and Windows |
 | **Streaming** | Sending the sound live, bit by bit, instead of as one file at the end |
 | **Code-switching** | A speaker changing language mid-sentence, as when an Italian lecture quotes Latin |
 
