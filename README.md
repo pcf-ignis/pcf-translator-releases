@@ -10,7 +10,7 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.4/PCF-Translator-1.3.4-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.4/PCF-Translator-Setup-1.3.4.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.5/PCF-Translator-1.3.5-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.5/PCF-Translator-Setup-1.3.5.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
@@ -39,8 +39,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.4-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.4/PCF-Translator-1.3.4-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.4.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.4/PCF-Translator-Setup-1.3.4.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.5-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.5/PCF-Translator-1.3.5-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.5.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.5/PCF-Translator-Setup-1.3.5.exe) |
 
 **2. Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -170,8 +170,22 @@ Your permanent keys never leave your computer. The app’s window only ever rece
 | | **Google Translate** | **Qwen** (AI translator) |
 |---|---|---|
 | Cost | Free | About 1–2 US cents per lecture |
-| Account | None | AssemblyAI account with credit (paid account) |
-| Style | Quick and literal, line by line | An AI model: usually more natural wording |
+| Account | None | AssemblyAI account with **added credit** (the free welcome credit doesn’t cover it) |
+| What it is | The same free service behind translate.google.com | An AI language model, run through your AssemblyAI account |
+| How it translates | Each line **on its own**, by pattern matching | Reads each line **as a piece of a lecture**, and is told which language the line is in |
+| Names and special words | Can mangle them (a name may be “translated” like an ordinary word) | Follows your **course glossary** (*Listening help for each course*): you set the English for a name or a Latin term, and it uses that every time |
+| Wording | Quick and literal; can sound stiff | Usually more natural and easier to read |
+| Mixed languages | Handles a line in one language well; a line that mixes Italian and Latin can come out confused | Copes better with Italian lectures that quote Latin, Greek or English |
+| Reliability | Unofficial service: it may slow down or stop without notice | A paid service, so steadier; can fail if your credit runs out |
+| Privacy | Text is sent to Google | Text is sent to AssemblyAI (the service you already use for listening) |
+
+**Which one is chosen for you?** The app picks a sensible partner for the listening service you choose:
+- **AssemblyAI STT-3.7** → **Qwen**, because the same account pays for both. (Until you add an AssemblyAI key, the app uses Google Translate.)
+- **Speechmatics Melia 1** → **Google Translate**, because it needs no extra account.
+
+You can change this at any time in *Settings → Translation*. A translator you picked yourself under *Advanced* is never overwritten.
+
+**Rule of thumb:** use **Google Translate** to keep it free and simple, and **Qwen** when the lecture is full of names and technical terms and you want the English to read naturally.
 
 Whichever you choose, **the other stands by as a backup**. If one stops working (Google busy, credit used up), the app switches by itself, so every line still gets translated.
 
