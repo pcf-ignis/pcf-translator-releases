@@ -7,7 +7,8 @@
 **Understand every lecture, live.**
 
 The professor speaks, and you read every word with its English translation beside it.<br>
-A free study aid for the Pontificio Collegio Filipino community.
+A free study aid for the Pontificio Collegio Filipino community.<br>
+<i>Through the contribution of PCF Ignis Batch</i>
 
 <a href="https://github.com/cjjocson/pcf-translator-releases/releases/latest"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/cjjocson/pcf-translator-releases/releases/latest"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
