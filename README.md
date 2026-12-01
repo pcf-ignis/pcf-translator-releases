@@ -10,7 +10,7 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/cjjocson/pcf-translator-releases/releases/latest"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/cjjocson/pcf-translator-releases/releases/latest"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/latest"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/latest"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
@@ -35,7 +35,7 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 ## 📥 Install in 3 steps
 
-**1. Download** the newest version from **[Releases](https://github.com/cjjocson/pcf-translator-releases/releases/latest)**:
+**1. Download** the newest version from **[Releases](https://github.com/pcf-ignis/pcf-translator-releases/releases/latest)**:
 
 | Your computer | Download this file |
 |---|---|
