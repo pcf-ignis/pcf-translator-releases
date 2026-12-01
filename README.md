@@ -98,6 +98,7 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 1. **Add a listening key.** Go to **Settings → Listening**, choose AssemblyAI or Speechmatics, and paste your key. Both give free credit to start.
 2. **Add a free Google Gemini key** in **Ask AI**, for summaries and flashcards. This is optional.
+   If Gemini is ever busy, the app offers a **free backup (Mistral)** that you set up in 3 steps.
 3. **Enter your timetable once per semester:** **The week in review → Set up timetable**. Every lecture is then filed into its course by itself.
 
 A getting-started guide opens on first launch. You can find it again, with a quick tour, in **Settings → Advanced → Maintenance**.
