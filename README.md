@@ -111,5 +111,5 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 ---
 
 <div align="center">
-<sub>Made possible through the effort of <b>PCF Ignis Batch</b> · Free software under the MIT License</sub>
+<sub>Free software under the MIT License</sub>
 </div>
