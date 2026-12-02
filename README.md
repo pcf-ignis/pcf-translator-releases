@@ -10,7 +10,7 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.6/PCF-Translator-1.3.6-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.6/PCF-Translator-Setup-1.3.6.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.7/PCF-Translator-1.3.7-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.7/PCF-Translator-Setup-1.3.7.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
@@ -24,7 +24,8 @@ A free study aid for the Pontificio Collegio Filipino community.<br>
 <tr><td>🎙️ <b>Live transcript</b></td><td>Every word appears as the professor speaks: Italian, Latin or English.</td></tr>
 <tr><td>🌍 <b>Instant translation</b></td><td>Each line is translated into English right next to it.</td></tr>
 <tr><td>⭐ <b>Notes and stars</b></td><td>Star the important lines. Write notes, add pictures or draw beside the transcript.</td></tr>
-<tr><td>🧠 <b>AI summaries</b></td><td>Each lecture gets a summary that follows the argument, key terms with Latin explained, the sources the professor cited (Scripture, Fathers, councils), flashcards, and a list of readings and deadlines.</td></tr>
+<tr><td>🧠 <b>AI study notes</b></td><td>Each lecture gets detailed study notes that follow the argument, key terms kept in Latin, Greek or Hebrew with their meaning, the sources the professor cited (Scripture, Fathers, councils), questions to test yourself, flashcards, and a list of readings and deadlines.</td></tr>
+<tr><td>🗣️ <b>Who is speaking</b></td><td>Optional speaker identification: Professor, Student 1, Student 2…</td></tr>
 <tr><td>📅 <b>The week in review</b></td><td>A month calendar of your lectures, sorted by course, with a summary of the week.</td></tr>
 <tr><td>💬 <b>Speak up in class</b></td><td>Type what you want to say and get it in the lecture’s language, ready to read aloud.</td></tr>
 </table>
@@ -39,8 +40,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.6-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.6/PCF-Translator-1.3.6-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.6.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.6/PCF-Translator-Setup-1.3.6.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.7-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.7/PCF-Translator-1.3.7-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.7.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.7/PCF-Translator-Setup-1.3.7.exe) |
 
 **2. Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -115,6 +116,15 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 
 Newest first. You don’t need to do anything: the app offers each update by itself.
 
+**Version 1.3.7**
+- 🆕 **Detailed study notes:** each lecture summary is now full study notes, organised by topic, with sub-points, the professor’s examples and quotations, “Test yourself” questions and a glossary. Latin, Greek, Hebrew, German, French and Italian terms are kept in the original. A 1½-hour lecture is covered from start to finish. Prefer the short version? Settings → *Lecture summaries*.
+- 🆕 **Speaker identification** (off by default): shows who is speaking — Professor, Student 1, Student 2… — and you can rename them. It adds a little to the cost of each lecture; the button explains how much.
+- 🆕 **Fast translate:** each sentence is translated as soon as it is finished, handy when the professor is asking students questions.
+- 🆕 **Print and PDF:** short lines are joined into readable paragraphs (much fewer pages), and the print window shows a live preview.
+- 🛠️ **My timetable** locks once saved (press *Adjust my semester schedule* to change it), and a course that meets on several days is one block.
+- 🛠️ A fresher look, and times in the 24-hour clock.
+- 🛠️ **More reliable AI:** a free Mistral backup now works smoothly with the detailed notes, and OpenAI’s low-cost *gpt-6-luna* is suggested for anyone who prefers a paid service with no daily limit.
+
 **Version 1.3.6**
 - 🛠️ **Easier on the eyes:** the live draft line no longer flickers. A new setting, *While the professor speaks*, lets you choose steadier text, instant text, or finished lines only.
 - 🛠️ **Translations arrive sooner:** each line now holds one, two or three sentences (your choice in Settings), so long stretches are no longer held back.
@@ -125,13 +135,13 @@ Newest first. You don’t need to do anything: the app offers each update by its
 - 🆕 The app now picks a translator to match your listening service: **Qwen** with AssemblyAI, **Google Translate** with Speechmatics. You can still change it in Settings.
 - 📖 This page explains the difference between the two translators.
 
-**Version 1.3.4**
-- 🔧 Behind the scenes: updates now come from the new PCF Ignis address, so your app keeps finding them.
-
 <details>
 <summary><b>Earlier versions</b></summary>
 
 <br>
+
+**Version 1.3.4**
+- 🔧 Behind the scenes: updates now come from the new PCF Ignis address, so your app keeps finding them.
 
 **Version 1.3.3**
 - 🛠️ **Ask AI** no longer stops with “too many requests” so often. It uses the lighter Gemini model by default and tries another one when Google is busy.
