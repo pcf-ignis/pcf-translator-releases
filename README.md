@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="images/icon.png" width="96" alt="PCF Translator crest">
-
-# PCF Translator
-
-**Understand every lecture, live.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/art-banner-dark.svg"><img src="images/art-banner-light.svg" alt="PCF Translator: understand every lecture, live." width="830"></picture>
 
 The professor speaks, and you read every word with its English translation beside it.<br>
 A free study aid for the Pontificio Collegio Filipino community.<br>
@@ -14,45 +10,51 @@ A free study aid for the Pontificio Collegio Filipino community.<br>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
+<sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#under-the-hood">Under the hood</a></sub>
+
 </div>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
 
 ## ✨ What it does
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-flow-dark.svg"><img src="images/art-flow-light.svg" alt="How it works: the professor speaks, every word is written down, and English appears beside it." width="640"></picture></p>
+
 <table>
-<tr><td>🎙️ <b>Live transcript</b></td><td>Every word appears as the professor speaks: Italian, Latin or English.</td></tr>
-<tr><td>🌍 <b>Instant translation</b></td><td>Each line is translated into English right next to it.</td></tr>
-<tr><td>⭐ <b>Notes and stars</b></td><td>Star the important lines. Write notes, add pictures or draw beside the transcript.</td></tr>
-<tr><td>🧠 <b>AI study notes</b></td><td>Each lecture gets detailed study notes that follow the argument, key terms kept in Latin, Greek or Hebrew with their meaning, the sources the professor cited (Scripture, Fathers, councils), questions to test yourself, flashcards, and a list of readings and deadlines.</td></tr>
-<tr><td>🗣️ <b>Who is speaking</b></td><td>Optional speaker identification: Professor, Student 1, Student 2…</td></tr>
-<tr><td>📅 <b>The week in review</b></td><td>A month calendar of your lectures, sorted by course, with a summary of the week.</td></tr>
-<tr><td>💬 <b>Speak up in class</b></td><td>Type what you want to say and get it in the lecture’s language, ready to read aloud.</td></tr>
+<tr><td width="68" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-icon-mic-dark.svg"><img src="images/art-icon-mic-light.svg" alt="" width="48"></picture></td><td><b>Live transcript</b><br>Every word appears as the professor speaks: Italian, Latin or English.</td></tr>
+<tr><td width="68" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-icon-globe-dark.svg"><img src="images/art-icon-globe-light.svg" alt="" width="48"></picture></td><td><b>Instant translation</b><br>Each line is translated into English right next to it.</td></tr>
+<tr><td width="68" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-icon-star-dark.svg"><img src="images/art-icon-star-light.svg" alt="" width="48"></picture></td><td><b>Notes and stars</b><br>Star the important lines. Write notes, add pictures or draw beside the transcript.</td></tr>
+<tr><td width="68" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-icon-sparkle-dark.svg"><img src="images/art-icon-sparkle-light.svg" alt="" width="48"></picture></td><td><b>AI study notes</b><br>Each lecture gets detailed study notes that follow the argument, key terms kept in Latin, Greek or Hebrew with their meaning, the sources the professor cited (Scripture, Fathers, councils), questions to test yourself, flashcards, and a list of readings and deadlines.</td></tr>
+<tr><td width="68" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-icon-user-dark.svg"><img src="images/art-icon-user-light.svg" alt="" width="48"></picture></td><td><b>Who is speaking</b><br>Optional speaker identification: Professor, Student 1, Student 2…</td></tr>
+<tr><td width="68" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-icon-calendar-dark.svg"><img src="images/art-icon-calendar-light.svg" alt="" width="48"></picture></td><td><b>The week in review</b><br>A month calendar of your lectures, sorted by course, with a summary of the week.</td></tr>
+<tr><td width="68" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-icon-chat-dark.svg"><img src="images/art-icon-chat-light.svg" alt="" width="48"></picture></td><td><b>Speak up in class</b><br>Type what you want to say and get it in the lecture’s language, ready to read aloud.</td></tr>
 </table>
 
 Your transcripts stay on your computer, and your keys are stored securely on it.
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="install"></a>
 
 ## 📥 Install in 3 steps
 
-**1. Download** the installer for your computer. Click the button at the top, or the file name below:
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-1-dark.svg"><img src="images/art-step-1-light.svg" alt="Step 1" width="30" align="absmiddle"></picture> **Download** the installer for your computer. Click the button at the top, or the file name below:
 
 | Your computer | Download this file |
 |---|---|
 | 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.9-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.9/PCF-Translator-1.3.9-universal.pkg) |
 | 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.9.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.9/PCF-Translator-Setup-1.3.9.exe) |
 
-**2. Open it** and follow the installer.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-2-dark.svg"><img src="images/art-step-2-light.svg" alt="Step 2" width="30" align="absmiddle"></picture> **Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
 - **Windows:** keep the suggested folder → Install → Finish
 
-**3. Start PCF Translator** and press the gold **Start** button. When asked, **allow the microphone**.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-3-dark.svg"><img src="images/art-step-3-light.svg" alt="Step 3" width="30" align="absmiddle"></picture> **Start PCF Translator** and press the gold **Start** button. When asked, **allow the microphone**.
 
-> [!NOTE]
+> [!WARNING]
 > PCF Translator is free and isn’t sold through Apple or Microsoft, so the first time your computer may say it can’t check who made it. That’s expected. Here’s what to do 👇
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
 
 ## 🛡️ If your computer blocks the installer
 
@@ -93,16 +95,22 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 </details>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="first-steps"></a>
 
 ## 🚀 First steps
 
 1. **Add a listening key.** Go to **Settings → Listening**, choose AssemblyAI or Speechmatics, and paste your key. Both give free credit to start.
-2. **Add a free Google Gemini key** in **Ask AI**, for summaries and flashcards. This is optional.
+2. **Add a free Google Gemini key** (**Settings → Summaries and Ask AI**). It is needed for the **summaries, flashcards and the week in review**; until it is added, the app shows a reminder with a **Get a free key** button that opens [Google AI Studio → API keys](https://aistudio.google.com/apikey). Recording and translation work without it.
    If Gemini is ever busy, the app offers a **free backup (Mistral)** that you set up in 3 steps.
 3. **Enter your timetable once per semester:** **The week in review → Set up timetable**. Every lecture is then filed into its course by itself.
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-lecture-flow-dark.svg"><img src="images/art-lecture-flow-light.svg" alt="A lecture from start to finish: press Start, listen, press Stop, read the notes." width="640"></picture></p>
+
 A getting-started guide opens on first launch. You can find it again, with a quick tour, in **Settings → Advanced → Maintenance**.
+
+<a id="week-in-review"></a>
 
 ## 📖 Beginner’s guide: The week in review
 
@@ -113,7 +121,7 @@ A getting-started guide opens on first launch. You can find it again, with a qui
 
 **The week in review** is the second tab at the top, beside **Lecture**. It gathers everything you have recorded, files each lecture into its course for you, and helps you study. Start with the timetable: it takes five minutes, once per semester.
 
-### Step 1. Enter your timetable
+### <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-1-dark.svg"><img src="images/art-step-1-light.svg" alt="Step 1." width="30" align="absmiddle"></picture> Enter your timetable
 
 Open **The week in review → Set up timetable**.
 
@@ -128,11 +136,12 @@ Open **The week in review → Set up timetable**.
 
 Once saved, the timetable is **locked** so it can’t be changed by accident. A new semester? Press **Adjust my semester schedule**, then **New semester** (you can copy the classes of the last one).
 
-> 💡 **Choose the course automatically from my timetable** (on the right) is the useful switch. With it on, a lecture you record during one of your classes is saved straight into that course. Outside class times it is saved without a course, and you can still choose one by hand in **Settings → Your lecture**.
+> [!TIP]
+> **Choose the course automatically from my timetable** (on the right) is the useful switch. With it on, a lecture you record during one of your classes is saved straight into that course. Outside class times it is saved without a course, and you can still choose one by hand in **Settings → Your lecture**.
 
 Already recorded lectures before you set this up? Press **Find lectures to sort** (on the right): the app finds lectures whose time matches a class, you untick any that are wrong, and it files the rest in one go.
 
-### Step 2. Look at your week
+### <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-2-dark.svg"><img src="images/art-step-2-light.svg" alt="Step 2." width="30" align="absmiddle"></picture> Look at your week
 
 <img src="images/week-3-week.png" width="760" alt="The week by week view with a month calendar on the right">
 
@@ -141,7 +150,7 @@ Already recorded lectures before you set this up? Press **Find lectures to sort*
 - **Summary of the week** is a written review of the week, course by course, with **all your things to do** (readings, papers, exams) gathered in one list, and which lecture each one came from.
 - **by course / by day** switches how the week’s lectures are grouped.
 
-### Step 3. Review a whole course
+### <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-3-dark.svg"><img src="images/art-step-3-light.svg" alt="Step 3." width="30" align="absmiddle"></picture> Review a whole course
 
 <img src="images/week-4-course.png" width="760" alt="The course by course view for one course">
 
@@ -168,7 +177,9 @@ Summaries, flashcards and the week in review use your free Gemini key (see **Fir
 
 </details>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="backup"></a>
 
 ## 💾 Back up your lectures
 
@@ -179,6 +190,7 @@ Summaries, flashcards and the week in review use your free Gemini key (see **Fir
 
 A backup is **one normal .zip file** that you can open by double-click on a Mac or Windows. Inside, your lectures are sorted by **semester → course → date**, so it’s easy to find things. Nothing is uploaded: you choose where the file goes (a USB stick, an external disk, or a Google Drive or OneDrive folder if you like).
 
+> [!NOTE]
 > Needs version **1.3.8 or newer**.
 
 ### Make a backup
@@ -229,7 +241,9 @@ It works across computers: a backup made on a Mac restores on a Windows PC, and 
 
 </details>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="feedback"></a>
 
 ## 💬 Report a problem or suggest an idea
 
@@ -242,6 +256,7 @@ It works across computers: a backup made on a Mac restores on a Windows PC, and 
 
 PCF Translator is made for you and gets better because of what you tell us. A bug, something confusing, or an idea for a new feature: **every message helps**, and takes less than a minute. Thank you for helping us improve the app!
 
+> [!NOTE]
 > Needs version **1.3.8 or newer**. The app updates itself, so you will have it soon.
 
 ### How to send it
@@ -278,7 +293,7 @@ Your message stays in the box, so nothing is lost. Try again when you are online
 
 </details>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
 
 ## 🔄 Updates
 
@@ -286,7 +301,9 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 - **Mac:** menu bar → **PCF Translator** → **Check for Updates…**
 - **Windows:** **Help** → **Check for Updates…**
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="whats-new"></a>
 
 ## 🆕 What’s new
 
@@ -351,7 +368,9 @@ Newest first. You don’t need to do anything: the app offers each update by its
 
 <sub>🆕 new · 🛠️ made better · 🔧 behind the scenes</sub>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="under-the-hood"></a>
 
 ## 🔧 Under the hood
 
@@ -401,7 +420,8 @@ Your permanent keys never leave your computer. The app’s window only ever rece
 - **While the professor speaks** (*Settings*) controls the grey draft line. *Steadier text* (the default) stops it flickering as the listening service rewrites it, *Instant* shows every change, and *Only finished lines* shows no moving draft at all.
 - **Sentences per line** (one, two or three) decides how much is gathered before a line is translated: fewer sentences means the translation appears sooner. **Pause before a new line** ends a line early when the lecturer stops speaking. If the lecturer says many sentences in one go, the app cuts them into lines of the size you chose.
 
-> 💡 A microphone close to the professor (USB, clip-on, or a phone used as a microphone) improves accuracy more than any setting.
+> [!TIP]
+> A microphone close to the professor (USB, clip-on, or a phone used as a microphone) improves accuracy more than any setting.
 
 </details>
 
@@ -560,7 +580,7 @@ In short: the desktop app is the foundation, the design makes a phone version **
 
 </details>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
 
 <div align="center">
 <sub>Free software under the MIT License</sub>
