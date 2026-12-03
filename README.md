@@ -10,7 +10,7 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.7/PCF-Translator-1.3.7-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.7/PCF-Translator-Setup-1.3.7.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.8/PCF-Translator-1.3.8-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.8/PCF-Translator-Setup-1.3.8.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
@@ -40,8 +40,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.7-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.7/PCF-Translator-1.3.7-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.7.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.7/PCF-Translator-Setup-1.3.7.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.8-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.8/PCF-Translator-1.3.8-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.8.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.8/PCF-Translator-Setup-1.3.8.exe) |
 
 **2. Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -104,6 +104,182 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 A getting-started guide opens on first launch. You can find it again, with a quick tour, in **Settings → Advanced → Maintenance**.
 
+## 📖 Beginner’s guide: The week in review
+
+<details>
+<summary><b>Open the guide: your timetable, your week and your courses</b></summary>
+
+<br>
+
+**The week in review** is the second tab at the top, beside **Lecture**. It gathers everything you have recorded, files each lecture into its course for you, and helps you study. Start with the timetable: it takes five minutes, once per semester.
+
+### Step 1. Enter your timetable
+
+Open **The week in review → Set up timetable**.
+
+<img src="images/week-1-timetable.png" width="760" alt="The timetable form with three courses, Moral Theology on Monday and Thursday">
+
+1. **Semester.** The app starts with the usual semesters (1st semester October–January, 2nd February–June, intersession July–September). Check the dates, or change them.
+2. **Course.** Type the course name, for example *Moral Theology*. Add the lecturer or room if you like (optional).
+3. **Day and time.** Choose the day and the times it starts and ends. If a course meets **twice a week**, press **+ Add another day for this course**: it stays one course with two days. Use **Add a course** for the next one.
+4. Press **Save timetable**.
+
+<img src="images/week-2-saved.png" width="760" alt="The saved timetable with course cards and a weekly grid">
+
+Once saved, the timetable is **locked** so it can’t be changed by accident. A new semester? Press **Adjust my semester schedule**, then **New semester** (you can copy the classes of the last one).
+
+> 💡 **Choose the course automatically from my timetable** (on the right) is the useful switch. With it on, a lecture you record during one of your classes is saved straight into that course. Outside class times it is saved without a course, and you can still choose one by hand in **Settings → Your lecture**.
+
+Already recorded lectures before you set this up? Press **Find lectures to sort** (on the right): the app finds lectures whose time matches a class, you untick any that are wrong, and it files the rest in one go.
+
+### Step 2. Look at your week
+
+<img src="images/week-3-week.png" width="760" alt="The week by week view with a month calendar on the right">
+
+- **Week by week** shows the lectures of one week. Use the arrows to change week, **Today** to come back, or click a day in the calendar on the right to see only that day.
+- Each lecture is a card: **open it** to read it, or delete it with the bin (it waits in *Recently deleted* for 30 days).
+- **Summary of the week** is a written review of the week, course by course, with **all your things to do** (readings, papers, exams) gathered in one list, and which lecture each one came from.
+- **by course / by day** switches how the week’s lectures are grouped.
+
+### Step 3. Review a whole course
+
+<img src="images/week-4-course.png" width="760" alt="The course by course view for one course">
+
+Choose **Course by course**, then pick the course (and the academic year if you have more than one).
+
+- You see every lecture of that course from its first day, how many hours were recorded and how many moments you starred.
+- A **course summary** is written for you and keeps itself up to date as new lectures arrive. Before an exam you can ask for a more thorough review.
+- **More** shows the class times and the course’s flashcards.
+
+### Other things that help you study
+
+| What | Where |
+|---|---|
+| ⭐ **Star** an important line while the professor speaks (press **S**) | Lecture tab |
+| 📝 **My notes**: write, add pictures or draw beside the transcript (press **N**) | Lecture tab |
+| 🧠 **Summary**: study notes, “test yourself” questions and flashcards for one lecture | Lecture tab → Summary |
+| 🃏 **Practise flashcards** from the week or a course | The week in review → **More** |
+| 💬 **Ask AI** a question about a lecture | Lecture tab → Ask AI |
+| 🖨️ **Print / PDF** the week or a lecture, as readable paragraphs | The week in review → **More** |
+| 🌍 **Language of each course** and **Listening help for each course** (names, Latin terms and fixed English translations, so they are heard and translated the same way every time) | The week in review, on the right of the timetable |
+| ➕ **Add a lecture** a classmate recorded (a recording or a transcript) | Transcripts → Add a lecture |
+
+Summaries, flashcards and the week in review use your free Gemini key (see **First steps** above).
+
+</details>
+
+---
+
+## 💾 Back up your lectures
+
+<details>
+<summary><b>Open the guide: save all your lectures in one file, and bring them back</b></summary>
+
+<br>
+
+A backup is **one normal .zip file** that you can open by double-click on a Mac or Windows. Inside, your lectures are sorted by **semester → course → date**, so it’s easy to find things. Nothing is uploaded: you choose where the file goes (a USB stick, an external disk, or a Google Drive or OneDrive folder if you like).
+
+> Needs version **1.3.8 or newer**.
+
+### Make a backup
+
+**1.** Open **Transcripts** (top left) and press **Back up & restore…**
+
+<img src="images/backup-1-button.png" width="760" alt="The Transcripts panel with the Back up and restore button next to Add a lecture">
+
+**2.** Choose **what to include**: transcripts and translations, your notes, summaries and flashcards, and the **audio recordings** (which make the file much bigger: about 28 MB per lecture hour). Then choose **which lectures**: everything, one semester, one course, or single lectures. Tick **One file for each semester** if you want smaller files (handy for USB sticks that can’t hold a file over 4 GB).
+
+<img src="images/backup-2-choose.png" width="760" alt="The backup window with what to include and the list of semesters and courses">
+
+**3.** Press **Create backup**. The app writes the file and then **checks it** before saying it is complete.
+
+<img src="images/backup-3-done.png" width="760" alt="The backup complete message with the place where the file was saved">
+
+By default the file goes to **Documents → PCF Backups**. Use **Choose folder…** to save it somewhere else, for example straight onto a USB stick.
+
+### Automatic weekly backup (on by default)
+
+At the top of the same window, **Back up automatically every week** keeps a small safety copy for you, without you doing anything:
+
+- It saves **only text**: transcripts, your notes, summaries and flashcards. **Never the audio recordings, never your keys.**
+- There is **one file for each semester** (for example `PCF-Auto-2026-2027-1st-semester.zip`) in **Documents → PCF Backups**. Each week the new file **replaces the old one**, so nothing piles up, and the old one is only removed after the new one has been checked.
+- When a semester ends, the app makes a **final copy** of the whole semester (`PCF-Final-…zip`) and keeps it. The next semester starts its own file.
+- It works **while the app is open** (it can’t run when the app is closed). **Back up now** makes one straight away, and **Change folder…** lets you pick another place, for example a Google Drive or USB folder.
+- Your own backups (the ones you make yourself) are never touched or removed by it.
+
+### Bring lectures back (or copy them to another computer)
+
+**1.** **Transcripts → Back up & restore… → Restore → Choose a backup file…**
+
+**2.** The app shows what is inside, with a label on every lecture: **new** (you don’t have it), **already here**, or **different from yours**.
+
+<img src="images/backup-4-restore.png" width="760" alt="The restore window listing lectures by semester and course, with new labels">
+
+**3.** Tick the lectures you want and press **Restore the ticked lectures**. If a lecture is already here but different, you decide: **leave mine**, **keep both**, or **replace mine**. Nothing is overwritten unless you choose it.
+
+It works across computers: a backup made on a Mac restores on a Windows PC, and the other way round. You can also send a classmate a backup of one lecture, and they can restore it the same way.
+
+### Good to know
+
+- **Check this file** (in the Restore tab) reads a whole backup and confirms it is complete and not damaged.
+- Your **API keys are never** in a backup.
+- The file holds lectures and recordings that may include **other people’s voices** and it is not password-protected. Keep it somewhere you trust.
+- Make a backup before a big change (a new computer, or a reinstall), and from time to time at the end of a semester.
+- Lectures in **Recently deleted** are not included.
+
+</details>
+
+---
+
+## 💬 Report a problem or suggest an idea
+
+<details>
+<summary><b>Open the guide: how to send feedback, with pictures</b></summary>
+
+<br>
+
+### 🙏 Thank you!
+
+PCF Translator is made for you and gets better because of what you tell us. A bug, something confusing, or an idea for a new feature: **every message helps**, and takes less than a minute. Thank you for helping us improve the app!
+
+> Needs version **1.3.8 or newer**. The app updates itself, so you will have it soon.
+
+### How to send it
+
+**1.** Open **Settings** (top right), choose **Advanced**, open **Maintenance**, and press **Send feedback…**
+
+<img src="images/feedback-1-settings.png" width="760" alt="Settings, Advanced, Maintenance, with the Send feedback button">
+
+**2.** Write what happened, or what you would like, **in your own words**. Italian or English are both fine. Then press **Send**.
+
+<img src="images/feedback-2-write.png" width="760" alt="The Send feedback window with one text box and the Send button">
+
+**3.** That’s all. You will see a thank-you message.
+
+<img src="images/feedback-3-thanks.png" width="760" alt="The thank-you message after sending">
+
+### What is sent?
+
+- ✅ **Your message.**
+- ✅ **A short technical report** to help find the cause: the app version, your computer type, which settings were on, and the app’s log from your last three lectures.
+- ❌ **Never** your keys, your lecture text, your notes or your audio.
+- 🔎 Want to check first? Press **See what is sent** in the window. Nothing leaves your computer until you press **Send**.
+
+### Tips for a useful message
+
+- Say **what you were doing** and **what you expected**. For example: “I pressed Stop and the summary never appeared.”
+- Say **when** it happened, so we can find it in the log.
+- Send feedback soon after the problem, while the log still covers it.
+- You can send as often as you like (one message a minute).
+
+### Without internet, or if sending fails
+
+Your message stays in the box, so nothing is lost. Try again when you are online. Or press **Copy diagnostics…** (same place), paste it into a message and send it to whoever helps you with the app.
+
+</details>
+
+---
+
 ## 🔄 Updates
 
 PCF Translator checks for a new version once a day and offers it to you. To check now:
@@ -115,6 +291,13 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 ## 🆕 What’s new
 
 Newest first. You don’t need to do anything: the app offers each update by itself.
+
+**Version 1.3.8**
+- 🆕 **Back up your lectures:** *Transcripts → Back up & restore…* saves your lectures in **one .zip file**, sorted by semester, then course, then date. You choose what goes in (with or without the audio), and the app checks the file before saying it is done. The same window **brings lectures back**, on this or another computer (Mac or Windows), and never overwrites anything without asking.
+- 🆕 **Automatic weekly backup** (on by default): once a week, while the app is open, it saves your text, notes and summaries (never the recordings or your keys). One file per semester; each week’s file replaces the last, and when a semester ends its final copy is kept and the next semester starts a new file. You can switch it off or change the folder in the same window.
+- 🆕 **Send feedback:** *Settings → Send feedback…* is one box for a problem or an idea. The app adds the recent log (with personal details and keys removed) so the problem is easier to find.
+- 🛠️ Adding a lecture, re-running one and backing up now wait for each other, so a backup never copies a lecture that is still being written.
+- 📖 New guides on this page: the week in review for beginners, backups, and how to report a problem.
 
 **Version 1.3.7**
 - 🆕 **Detailed study notes:** each lecture summary is now full study notes, organised by topic, with sub-points, the professor’s examples and quotations, “Test yourself” questions and a glossary. Latin, Greek, Hebrew, German, French and Italian terms are kept in the original. A 1½-hour lecture is covered from start to finish. Prefer the short version? Settings → *Lecture summaries*.
@@ -131,14 +314,14 @@ Newest first. You don’t need to do anything: the app offers each update by its
 - 🛠️ **Better summaries:** they follow the lecturer’s argument, explain Latin terms, use your course’s own words and list the sources cited (Scripture, Fathers, councils).
 - 🛠️ **The week in review** shows which course and session each “thing to do” came from, and opens it.
 
-**Version 1.3.5**
-- 🆕 The app now picks a translator to match your listening service: **Qwen** with AssemblyAI, **Google Translate** with Speechmatics. You can still change it in Settings.
-- 📖 This page explains the difference between the two translators.
-
 <details>
 <summary><b>Earlier versions</b></summary>
 
 <br>
+
+**Version 1.3.5**
+- 🆕 The app now picks a translator to match your listening service: **Qwen** with AssemblyAI, **Google Translate** with Speechmatics. You can still change it in Settings.
+- 📖 This page explains the difference between the two translators.
 
 **Version 1.3.4**
 - 🔧 Behind the scenes: updates now come from the new PCF Ignis address, so your app keeps finding them.
