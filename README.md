@@ -6,7 +6,7 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.9/PCF-Translator-1.3.9-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.9/PCF-Translator-Setup-1.3.9.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.10/PCF-Translator-1.3.10-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.10/PCF-Translator-Setup-1.3.10.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
@@ -42,8 +42,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.9-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.9/PCF-Translator-1.3.9-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.9.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.9/PCF-Translator-Setup-1.3.9.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.10-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.10/PCF-Translator-1.3.10-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.10.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.10/PCF-Translator-Setup-1.3.10.exe) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-2-dark.svg"><img src="images/art-step-2-light.svg" alt="Step 2" width="30" align="absmiddle"></picture> **Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -309,6 +309,12 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 
 Newest first. You don’t need to do anything: the app offers each update by itself.
 
+**Version 1.3.10**
+- 🆕 **Connection check:** a small signal icon beside the red recording pill shows how good your internet is. It stays quiet and green when all is well, and stands out only when the connection is weak. Hover over it for the details, and press *Test again* to check before a lecture.
+- 🆕 **Lighter live audio on a slow connection:** the app now sends Opus audio at 24 kbps, about a tenth of the data, so live text keeps flowing on a weak network. The saved recording keeps its full quality. You can change this in *Settings → Recording and files → Live audio on a slow connection*.
+- 🆕 **Classes that were not held:** in *The week in review*, a class with no recording can be marked *No class* (holiday, lecturer away), or you can add a classmate’s recording or transcript right from the list.
+- 🛠️ **Updates are more reliable:** the update window now shows what is new, and a Mac that cannot check for an update (error 403) tries again later by itself.
+
 **Version 1.3.9**
 - 🔧 **Security update:** safer update and connection components, extra protection so that nothing hidden inside a lecture’s text or a file from a classmate can run inside the app, and web pages or pictures that carry scripts are now downloaded instead of opened in the app. Your keys stay in the Keychain / Windows login store as before.
 - 🔔 **Gemini key reminder:** if no Gemini key is saved, a notice explains it is needed for summaries and the week in review, links to Google’s free key page and takes you to the box where you paste it.
@@ -321,6 +327,11 @@ Newest first. You don’t need to do anything: the app offers each update by its
 - 🛠️ Adding a lecture, re-running one and backing up now wait for each other, so a backup never copies a lecture that is still being written.
 - 📖 New guides on this page: the week in review for beginners, backups, and how to report a problem.
 
+<details>
+<summary><b>Earlier versions</b></summary>
+
+<br>
+
 **Version 1.3.7**
 - 🆕 **Detailed study notes:** each lecture summary is now full study notes, organised by topic, with sub-points, the professor’s examples and quotations, “Test yourself” questions and a glossary. Latin, Greek, Hebrew, German, French and Italian terms are kept in the original. A 1½-hour lecture is covered from start to finish. Prefer the short version? Settings → *Lecture summaries*.
 - 🆕 **Speaker identification** (off by default): shows who is speaking — Professor, Student 1, Student 2… — and you can rename them. It adds a little to the cost of each lecture; the button explains how much.
@@ -329,11 +340,6 @@ Newest first. You don’t need to do anything: the app offers each update by its
 - 🛠️ **My timetable** locks once saved (press *Adjust my semester schedule* to change it), and a course that meets on several days is one block.
 - 🛠️ A fresher look, and times in the 24-hour clock.
 - 🛠️ **More reliable AI:** a free Mistral backup now works smoothly with the detailed notes, and OpenAI’s low-cost *gpt-6-luna* is suggested for anyone who prefers a paid service with no daily limit.
-
-<details>
-<summary><b>Earlier versions</b></summary>
-
-<br>
 
 **Version 1.3.6**
 - 🛠️ **Easier on the eyes:** the live draft line no longer flickers. A new setting, *While the professor speaks*, lets you choose steadier text, instant text, or finished lines only.
@@ -389,6 +395,8 @@ Newest first. You don’t need to do anything: the app offers each update by its
 4. Everything is written to your computer **as it happens**, so a crash or a lost connection doesn’t lose the lecture. The sound is also saved as an `.m4a` recording.
 
 Your permanent keys never leave your computer. The app’s window only ever receives a **temporary key that expires after a minute**.
+
+**The connection check.** Next to the *Idle / REC* capsule there is a small signal icon: calm green when the connection is good, amber or red when it is too weak for live transcription. Hover over it for the numbers. When the app opens (and when your network changes) it runs a quick test of about 0.6 MB, once, using Cloudflare’s public speed-test addresses (`speed.cloudflare.com`) and a short “hello” to the listening service you chose. Only random bytes are sent: no keys, names or lecture text, and nothing is stored. It never tests during a lecture; then the icon only reads how much sound is waiting to be sent. On a slow connection (under about 300 kbps of upload, or when the live stream stalls) the app sends the live sound to AssemblyAI as Opus at 24 kbps instead of 256 kbps; in a test on a real lecture it gave nearly the same words. The saved recording is separate and keeps its quality. *Settings → Recording and files → Live audio on a slow connection* lets you choose another format or full quality.
 
 </details>
 
