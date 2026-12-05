@@ -6,7 +6,7 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.11/PCF-Translator-1.3.11-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.11/PCF-Translator-Setup-1.3.11.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.12/PCF-Translator-1.3.12-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.12/PCF-Translator-Setup-1.3.12.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
@@ -42,8 +42,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.11-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.11/PCF-Translator-1.3.11-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.11.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.11/PCF-Translator-Setup-1.3.11.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.12-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.12/PCF-Translator-1.3.12-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.12.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.12/PCF-Translator-Setup-1.3.12.exe) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-2-dark.svg"><img src="images/art-step-2-light.svg" alt="Step 2" width="30" align="absmiddle"></picture> **Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -440,6 +440,11 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 
 Newest first. You don’t need to do anything: the app offers each update by itself.
 
+**Version 1.3.12**
+- 🛠️ **The connection signal works again:** the small signal icon and the weak-internet notice had stopped in 1.3.11.
+- 🛠️ **Your lectures are saved more safely:** lines reach your computer every few seconds, never twice, and a warning stays on screen if something can’t be saved.
+- 🛠️ **Better translations:** your course’s glossary now works for every language and for Google Translate, and a translation is never left blank.
+
 **Version 1.3.11**
 - 🆕 **A new translator, Gemma:** it translates more accurately, and you can choose it in Settings. If it is slow or busy, the app switches to Qwen and then to Google Translate by itself, so lines never stop.
 - 🆕 **Quick switch in the lecture window:** change the translator or the language without leaving the lecture.
@@ -454,15 +459,15 @@ Newest first. You don’t need to do anything: the app offers each update by its
 - 📖 **New guides on this page:** *The main screen, button by button*, *If your internet is weak* (what the app does by itself, and how to choose the live audio format), and a fuller explanation of the two listening services.
 - 🛠️ **Updates are more reliable:** the update window now shows what is new, and a Mac that cannot check for an update (error 403) tries again later by itself.
 
-**Version 1.3.9**
-- 🔧 **Security update:** safer update and connection components, extra protection so that nothing hidden inside a lecture’s text or a file from a classmate can run inside the app, and web pages or pictures that carry scripts are now downloaded instead of opened in the app. Your keys stay in the Keychain / Windows login store as before.
-- 🔔 **Gemini key reminder:** if no Gemini key is saved, a notice explains it is needed for summaries and the week in review, links to Google’s free key page and takes you to the box where you paste it.
-- 🛠️ Fewer unnecessary writes to your disk, and the *Speaker identification* and *Fast translate* buttons now show one hint instead of two.
-
 <details>
 <summary><b>Earlier versions</b></summary>
 
 <br>
+
+**Version 1.3.9**
+- 🔧 **Security update:** safer update and connection components, extra protection so that nothing hidden inside a lecture’s text or a file from a classmate can run inside the app, and web pages or pictures that carry scripts are now downloaded instead of opened in the app. Your keys stay in the Keychain / Windows login store as before.
+- 🔔 **Gemini key reminder:** if no Gemini key is saved, a notice explains it is needed for summaries and the week in review, links to Google’s free key page and takes you to the box where you paste it.
+- 🛠️ Fewer unnecessary writes to your disk, and the *Speaker identification* and *Fast translate* buttons now show one hint instead of two.
 
 **Version 1.3.8**
 - 🆕 **Back up your lectures:** *Transcripts → Back up & restore…* saves your lectures in **one .zip file**, sorted by semester, then course, then date. You choose what goes in (with or without the audio), and the app checks the file before saying it is done. The same window **brings lectures back**, on this or another computer (Mac or Windows), and never overwrites anything without asking.
