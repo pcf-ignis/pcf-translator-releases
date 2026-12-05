@@ -10,7 +10,7 @@ A free study aid for the Pontificio Collegio Filipino community.<br>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
-<sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#under-the-hood">Under the hood</a></sub>
+<sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#main-screen">Main screen</a> · <a href="#weak-connection">Weak internet</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#under-the-hood">Under the hood</a></sub>
 
 </div>
 
@@ -109,6 +109,137 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-lecture-flow-dark.svg"><img src="images/art-lecture-flow-light.svg" alt="A lecture from start to finish: press Start, listen, press Stop, read the notes." width="640"></picture></p>
 
 A getting-started guide opens on first launch. You can find it again, with a quick tour, in **Settings → Advanced → Maintenance**.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="main-screen"></a>
+
+## 🖱️ The main screen, button by button
+
+New to the app? This is the first screen you see. Every button has a number, and the tables underneath say in plain words what it does. **You can press any of them to see what happens.** Nothing is recorded until you press **Start**, and nothing is ever deleted without asking you first.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ui-main-dark.svg"><img src="images/ui-main-light.svg" alt="The main screen with 16 numbered buttons: the two pages, the status, the connection icon, the language, speaker identification, fast translate, Start, Settings, Transcripts, My notes, Summary, Ask AI, Interactive, Focus, the columns button and the transcript." width="830"></picture></p>
+
+### Before the lecture
+
+| | Button | What it does |
+|:-:|---|---|
+| **1** | **Lecture** and **The week in review** | The two pages of the app. **Lecture** is where you record and read the live text. **The week in review** shows everything you recorded, by week and by course ([guide below](#week-in-review)). Press **W** to switch. |
+| **2** | **Status** (*Idle*) | Says what the app is doing. *Idle* means nothing is recording. During a lecture it turns red and shows **REC** with the time, and a small bar that moves with the sound of the room. If the bar stays flat, the microphone hears nothing: check the microphone under **Settings**. |
+| **3** | **Connection icon** | A small signal icon. Green means the internet is good; amber or red means it is weak. Hover over it for the numbers. [More below](#weak-connection). |
+| **4** | **Language** (*AssemblyAI · Auto*) | The language of the lecture, and the listening service you use. **Auto** follows a professor who moves between Italian, Latin and English. In a noisy room, or when the whole lecture is in one language, choose that language: the text is more accurate. |
+| **5** | **Speaker identification** | Adds who is speaking: *Professor*, *Student 1*… It is off by default, it costs a little extra per hour, and it is set before you press Start. It appears only if your listening service offers it. Hover over it to see the price. |
+| **6** | **Fast translate** | Sends each sentence to be translated the moment it ends, instead of waiting to gather two or three. Useful when the professor puts questions to students. Lines are shorter, so the English may be a little less exact. You can switch it on and off during a lecture. |
+| **7** | **Start** | Begins the lecture. The first time, your computer asks to allow the microphone: say yes. Once recording, Start turns grey and **Pause** and **Stop** become active. After a lecture ends, the button reads **New session**. |
+| **8** | **Settings** | Opens the side panel: your keys, microphone, languages, translation, backups and feedback. [First steps](#first-steps) says what to enter first. |
+| **9** | **Transcripts** | Your saved lectures, by course. Open one, search by a name or a word, rename it, move it to a course, or delete it (it waits in *Recently deleted* for 30 days). Here you also find **Add a lecture** (a recording or a transcript from a classmate) and **Back up & restore…**. |
+| **10** | **My notes** (**N**) | A notebook beside the transcript: write, add pictures or draw. Pressing **N** also stamps the time of the latest line, and you can click that time later to jump back to it. |
+| **11** | **Summary** | Study notes, your starred lines and flashcards for the lecture. Needs the free Gemini key from [First steps](#first-steps). |
+| **12** | **Ask AI** | Ask a question about the lecture, such as *What did I miss?* Ready-made questions are one click away. |
+| **13** | **Interactive** (**I**) | Type what you want to say, in your own language, and get it in the language of the lecture, ready to read aloud. You can **Listen** to it, play it **Slowly**, or **Show large**. |
+| **14** | **Focus** (**F**) | Hides everything except the transcript and your notes, so you can read in peace. Press **F** or **Esc** to come back. |
+| **15** | **Columns** | Shows or hides **Original** and **English** (and an optional third language). Drag the line between columns to make one wider. |
+| **16** | **Original** and **English** | The transcript itself. On the left, the words as the professor said them; on the right, the translation. Each pair is one *line*. |
+
+> [!NOTE]
+> Once a lecture is open, **Print** and **More** appear beside these buttons: print or save a PDF, improve the English translation, or re-transcribe the recording.
+
+### During a lecture
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ui-live-dark.svg"><img src="images/ui-live-light.svg" alt="The screen during a lecture: the red REC pill, the connection icon, Pause and Stop, a starred line, and a grey draft line at the bottom." width="830"></picture></p>
+
+| | What you see | What it means |
+|:-:|---|---|
+| **1** | **REC 12:41** and the moving bar | The lecture is being recorded, and the sound is reaching the app. The text *Listening* confirms the listening service is connected. |
+| **2** | **Connection icon** | Stays calm and green when all is well. See [If your internet is weak](#weak-connection). |
+| **3** | **Pause** (**P**) | Stops listening without ending the lecture, for a break. The button becomes **Resume**, which carries on in the same transcript and recording. |
+| **4** | **Stop** | Ends the lecture, after one question: *End this session?* (**Keep going** lets you change your mind). Everything is then saved: the transcript, the recording, your stars and your notes. |
+| **5** | ★ **Star** (**S**) | Marks an important line. **S** stars the latest line (press it again to remove the star). Hover over any line to see the star and a note button on its left. |
+| **6** | **Grey line** | What the professor is saying *right now*. It can change a little as the service hears more. |
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ui-line-dark.svg"><img src="images/ui-line-light.svg" alt="How a line is made: you hear it, the line ends, it is translated, it is saved." width="560"></picture></p>
+
+The grey draft becomes a finished line when the professor pauses or finishes a sentence. The line is then translated, and it is **written to your computer at once**, so a crash never costs you the lecture. How long a line grows before it closes is set in *Settings* (*Sentences per line*, *Pause before a new line*).
+
+### Keyboard shortcuts
+
+They work whenever you are not typing in a box. Press **?** at any time to see the list.
+
+| Key | What it does |
+|:-:|---|
+| **P** | Pause or resume |
+| **S** | Star the latest line |
+| **N** | Open *My notes* and stamp the time |
+| **F** | Focus on or off |
+| **+** **−** | Larger or smaller transcript text |
+| **I** | Interactive mode on or off |
+| **W** | Switch between *Lecture* and *The week in review* |
+| **?** | Show all shortcuts |
+| **Esc** | Close a window, or leave Focus |
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="weak-connection"></a>
+
+## 📶 If your internet is weak
+
+Lecture halls often have poor Wi-Fi, so the app watches the connection and protects your lecture in layers. **You don’t have to do anything**: it switches by itself, and the little icon beside the red pill tells you what is going on.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ui-signal-dark.svg"><img src="images/ui-signal-light.svg" alt="The connection icon in four states: good, weak, too slow, and no internet." width="640"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ui-weak-dark.svg"><img src="images/ui-weak-light.svg" alt="What the app does when the connection is good, slow, lost, and back again." width="830"></picture></p>
+
+### 1. A quick check before the lecture
+
+When the app opens (and when your network changes) it measures the delay and the upload speed, once, in a few seconds. If the line is weak, a notice says so and offers **Test again**. A cable, or another network, usually helps. The details of this test are under [Under the hood](#under-the-hood).
+
+### 2. Lighter live audio: Opus at 24 kbps
+
+The live sound normally goes up at about **256 kbps**. That is too much for a weak line, so the app **switches by itself to Opus at 24 kbps**, about **a tenth of the data** (roughly 23 kbps in practice). It switches when:
+
+- the check before the lecture finds an upload under **300 kbps**, or
+- live audio starts to pile up and **stalls**, or
+- the stream **drops twice within 10 minutes**.
+
+Opus is a sound format made for speech, the same family used in phone and video calls. It keeps the voice clear while throwing away what a listening service doesn’t need. **Your saved recording is separate and keeps its full quality.**
+
+Does it cost accuracy? In a test on 10 minutes of a real lecture, compared with the full-quality run:
+
+| Live audio | Upload | Words that differ | Long words kept (names, technical terms) |
+|---|---:|---:|---:|
+| Full quality | 256 kbps | (reference) | 113 of 113 |
+| **Opus 24 kbps** (the default) | **23 kbps** | **2.6%** | **110 of 113** |
+| Opus 16 kbps | 15 kbps | 5.4% | 106 of 113 |
+| μ-law 16 kHz (the older light format) | 128 kbps | 2.1% | 111 of 113 |
+
+With Opus the connection needs only about **50–60 kbps of upload** for the live text, including some safety room. That is the sound; translation adds only small pieces of text.
+
+**You can choose another format** under **Settings → Recording and files → Live audio on a slow connection**:
+
+| Choice | When it helps |
+|---|---|
+| **Opus, 24 kbps** (default) | Almost always. Lightest, and nearly as accurate. |
+| **μ-law, 16 kHz** | If Opus ever gives odd results on your computer. About half the data of full quality. |
+| **Always full quality** | If you have a good connection and want the most exact text. |
+
+The app also falls back to μ-law by itself if a computer cannot make Opus. **Speechmatics always receives full-quality audio**, because only AssemblyAI is set up for the lighter formats. On a weak connection, AssemblyAI is the better choice.
+
+### 3. If the internet is lost
+
+- A line **“Connection lost at 10:42”** is added to the transcript, so you can see where the gap is.
+- The **microphone and the recording on your computer keep going**. A bar asks *Keep recording?*, and you can simply say yes.
+- **Lines already written stay saved.** Everything goes to your computer as it happens.
+- A line that is waiting to be **translated** shows *“No internet — will translate when the connection is back…”* and is translated as soon as the connection returns (the app waits up to 30 minutes for it). A translation that fails for another reason is retried.
+- The app tries to **reconnect every few seconds**, by itself. When it succeeds, *“Reconnected at 10:47”* is added.
+
+### 4. Filling the gaps afterwards
+
+The live text of the minutes **without internet cannot be sent later as it was spoken**, but nothing is lost: the sound was recorded on your computer. After you press **Stop**, the app sends those parts of the recording to the listening service and **writes the missing lines into the transcript, right where the gap was**. (It does this for parts of 15 seconds or longer.) Lines the service could not hear clearly are marked *unclear audio*, and re-checked from the recording in the same way.
+
+> [!TIP]
+> For an important lecture on a weak network, a cable or your phone’s hotspot placed near the window is worth more than any setting. And you can always keep going: the recording is safe, and the text is completed afterwards.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
 
 <a id="week-in-review"></a>
 
@@ -313,6 +444,7 @@ Newest first. You don’t need to do anything: the app offers each update by its
 - 🆕 **Connection check:** a small signal icon beside the red recording pill shows how good your internet is. It stays quiet and green when all is well, and stands out only when the connection is weak. Hover over it for the details, and press *Test again* to check before a lecture.
 - 🆕 **Lighter live audio on a slow connection:** the app now sends Opus audio at 24 kbps, about a tenth of the data, so live text keeps flowing on a weak network. The saved recording keeps its full quality. You can change this in *Settings → Recording and files → Live audio on a slow connection*.
 - 🆕 **Classes that were not held:** in *The week in review*, a class with no recording can be marked *No class* (holiday, lecturer away), or you can add a classmate’s recording or transcript right from the list.
+- 📖 **New guides on this page:** *The main screen, button by button*, *If your internet is weak* (what the app does by itself, and how to choose the live audio format), and a fuller explanation of the two listening services.
 - 🛠️ **Updates are more reliable:** the update window now shows what is new, and a Mac that cannot check for an update (error 403) tries again later by itself.
 
 **Version 1.3.9**
@@ -396,7 +528,7 @@ Newest first. You don’t need to do anything: the app offers each update by its
 
 Your permanent keys never leave your computer. The app’s window only ever receives a **temporary key that expires after a minute**.
 
-**The connection check.** Next to the *Idle / REC* capsule there is a small signal icon: calm green when the connection is good, amber or red when it is too weak for live transcription. Hover over it for the numbers. When the app opens (and when your network changes) it runs a quick test of about 0.6 MB, once, using Cloudflare’s public speed-test addresses (`speed.cloudflare.com`) and a short “hello” to the listening service you chose. Only random bytes are sent: no keys, names or lecture text, and nothing is stored. It never tests during a lecture; then the icon only reads how much sound is waiting to be sent. On a slow connection (under about 300 kbps of upload, or when the live stream stalls) the app sends the live sound to AssemblyAI as Opus at 24 kbps instead of 256 kbps; in a test on a real lecture it gave nearly the same words. The saved recording is separate and keeps its quality. *Settings → Recording and files → Live audio on a slow connection* lets you choose another format or full quality.
+**The connection check.** Next to the *Idle / REC* capsule there is a small signal icon: calm green when the connection is good, amber or red when it is too weak for live transcription. Hover over it for the numbers. When the app opens (and when your network changes) it runs a quick test of about 0.6 MB, once, using Cloudflare’s public speed-test addresses (`speed.cloudflare.com`) and a short “hello” to the listening service you chose. Only random bytes are sent: no keys, names or lecture text, and nothing is stored. It never tests during a lecture; then the icon only reads how much sound is waiting to be sent. On a slow connection (under about 300 kbps of upload, or when the live stream stalls) the app sends the live sound to AssemblyAI as Opus at 24 kbps instead of 256 kbps; in a test on a real lecture it gave nearly the same words. The saved recording is separate and keeps its quality. *Settings → Recording and files → Live audio on a slow connection* lets you choose another format or full quality. What the app does when the connection is weak or lost is explained in [If your internet is weak](#weak-connection).
 
 </details>
 
@@ -407,19 +539,73 @@ Your permanent keys never leave your computer. The app’s window only ever rece
 
 **ASR** (automatic speech recognition) is the technology that turns speech into text. The app works with two ASR services. Each person uses their own account and key.
 
-| | **AssemblyAI STT-3.7** ⭐ recommended | **Speechmatics Melia 1** 💰 cheapest |
-|---|---|---|
-| Price | US$0.30 per hour | US$0.20 per hour |
-| Free credit | US$50, once (about 160 hours) | US$100 for 12 months (about 500 hours) |
-| Languages | 32, switching mid-lecture | 55+, switching by itself |
-| “Words to listen for” list | ✅ Yes: names, Latin phrases, technical terms | ❌ Not yet |
-| AI translator (Qwen) | ✅ Same account pays for it | Needs an AssemblyAI account too |
-| Re-transcribing a recording | ✅ Universal-3.5 Pro, about $0.21/hour | ✅ Melia 1, about $0.13/hour |
+**At a glance:** **AssemblyAI STT-3.7** ⭐ is the recommended one; **Speechmatics Melia 1** 💰 is the cheapest. A full comparison table is at the end of this topic.
 
 **Which one?**
 - **AssemblyAI STT-3.7** is the default. It handles Italian lectures with Latin quotations well, and its word list helps with names and theology terms.
-- **Speechmatics Melia 1** costs less and covers more languages. It's a good choice if you don't need the word list or the Qwen translator.
+- **Speechmatics Melia 1** costs less and covers more languages. It's a good choice if you don't need the word list or the Qwen translator, and your internet is good.
 - An older engine, **Universal-3.6 Pro** ($0.45/hour), is still available under *Settings → Listening details*. It's the only one with an *Accuracy or speed* setting.
+
+#### 🅰️ AssemblyAI STT-3.7 Realtime, in more detail
+
+**What it is.** The newest *live* engine of AssemblyAI (its technical name is `assemblyai-stt-3-7-realtime`). “Realtime” or *streaming* means the sound is sent **while the professor speaks**, and text comes back within about a second, instead of after the lecture.
+
+**How a lecture passes through it**
+1. When you press **Start**, the app asks AssemblyAI for a **temporary key that expires after a minute** and opens a live connection (a *WebSocket*). Your permanent key never reaches the app’s window.
+2. The sound goes up in small pieces: mono, 16 000 samples a second, 16 bits each (about **256 kbps**), or **Opus at 24 kbps** when the connection is weak ([see above](#weak-connection)).
+3. AssemblyAI answers in **turns**. A turn is a stretch of speech that ends at a pause or the end of a sentence. While a turn is open, the engine sends a **draft** (the grey line) and keeps rewriting it as it hears more. When the turn closes, it sends the **finished text, already punctuated and capitalised**, with the **language it heard**, how sure it is, and the time of every word.
+4. The app gathers one to three finished sentences into a **line** (*Settings → Sentences per line*), sends it to the translator, and saves it.
+
+**What it does well for lectures**
+- **Changes language mid-lecture.** With **Auto**, every turn is labelled with the language it heard (the *IT*, *EN*, *LA* tags). This suits a professor who reads a Latin text inside an Italian lecture.
+- **The app tells it which languages to expect.** On Auto, the app passes the language of your course plus English. In a test on a real lecture this stopped the engine writing lines in Russian or Hebrew when the professor quoted *Shema Israel*, a mistake the older engine made.
+- **Learns your words.** The *Words to listen for* list (up to 100 names, Latin phrases and technical terms, the course’s own first) is handed to the engine before it starts. So is a one-sentence **description of the course**, which helps it choose between words that sound alike (for example *rettore*, not *attore*).
+- **Speaker names** (optional): *Professor*, *Student 1*… for a small extra charge per hour.
+- **Doesn’t guess when it can’t hear.** A line the engine could not make out is marked **unclear audio** instead of invented text, and is re-checked from the recording after the lecture.
+
+**What to know**
+- **Price:** US$0.30 per hour of lecture, counted as the sound is sent. **US$50 of free credit**, once.
+- **One account for translation too.** The AI translator (Qwen) is paid from the same AssemblyAI account, once you have added credit.
+- **The lighter formats are for AssemblyAI only.** It is the one that accepts Opus, which is why it copes best with a weak connection.
+- **After the lecture,** a recording can be written again with the more thorough *Universal-3.5 Pro* (about US$0.21 per hour), for example to fill gaps.
+
+#### 🅱️ Speechmatics Melia 1, in more detail
+
+**What it is.** The newest model of Speechmatics, a speech-recognition company based in the United Kingdom (its technical name is `melia-1`). It is **multilingual in one go**: instead of choosing a language, the app asks for “multi” and gives it a few **language hints** (the course’s language, English), and the engine follows the speaker from one language to another by itself.
+
+**How a lecture passes through it**
+1. When you press **Start**, the app asks Speechmatics for a **temporary key**, opens a live connection with it, and sends a start message with the model and the hints. Your permanent key stays on your computer.
+2. The sound goes up as plain **16 kHz, 16-bit mono** (about 256 kbps), the same as full quality for AssemblyAI. **It is never sent as Opus or μ-law.**
+3. Speechmatics sends **two kinds of text**: quick **partial** text that is still changing (the grey draft line), and **final** text for words it is sure of. It also signals a short quiet in the speech.
+4. Unlike AssemblyAI, it does not close the lines itself. **The app joins the final words into lines**, and ends a line when the professor has paused *and* a whole sentence is complete. The result reads the same as with the other service.
+
+**What it does well for lectures**
+- **More languages:** 55 and more, with automatic switching, which helps with lecturers who use German, French, Spanish or English in the same lecture.
+- **Lower price:** US$0.20 per hour, and a larger free credit: **US$100 for 12 months** (about 500 hours).
+- **Speaker names** (optional), as with AssemblyAI, with a limit on how many speakers to expect.
+- **Writing a recording again** afterwards uses the same engine, about **US$0.13 per hour**.
+
+**What to know**
+- **No “words to listen for” list yet.** Rare names and Latin terms are not helped in advance, so they can come out mis-spelled. Courses with many such words are better with AssemblyAI.
+- **No Opus.** On a weak connection Speechmatics still needs the full upload (about 256 kbps), so it is the more fragile choice on a poor line. The recording and the gap-filling after Stop still protect the lecture.
+- **Translation:** Google Translate is chosen for you, which is free. The AI translator (Qwen) needs an AssemblyAI account as well.
+- **If the key is refused or the credit is used up,** the app says so in plain words, and you can press **Resume** once it is fixed.
+
+#### ⚖️ Side by side
+
+| | **AssemblyAI STT-3.7** | **Speechmatics Melia 1** |
+|---|---|---|
+| Best for | Italian lectures with Latin, names and theology terms | Many languages, lowest price |
+| Live price | US$0.30/hour | US$0.20/hour |
+| Free credit | US$50, once (about 160 hours) | US$100 for 12 months (about 500 hours) |
+| How text arrives | In **turns**, finished and punctuated | **Partial** words, joined into lines by the app |
+| Languages | 32, labelled on each line | 55+, followed automatically |
+| Words to listen for | ✅ up to 100, plus a course description | ❌ not yet |
+| Weak connection | ✅ **Opus 24 kbps** (about 23 kbps) | Full audio only (about 256 kbps) |
+| Re-transcribing a recording | Universal-3.5 Pro, about US$0.21/hour | Melia 1, about US$0.13/hour |
+| Default translator | Qwen (same account) | Google Translate (free) |
+
+<sub>Prices and free credit are the providers’ own and can change; check their sites. The app counts what you spend (*Settings → AssemblyAI credit*).</sub>
 
 **Settings that make the biggest difference** (*Settings → Listening details*):
 - **Lecture language:** *Auto* follows a professor who switches between Italian, Latin and English. If the room is noisy, pick the main language; recognition gets more accurate.
