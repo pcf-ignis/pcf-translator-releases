@@ -6,7 +6,7 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.10/PCF-Translator-1.3.10-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.10/PCF-Translator-Setup-1.3.10.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.11/PCF-Translator-1.3.11-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.11/PCF-Translator-Setup-1.3.11.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
@@ -42,8 +42,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.10-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.10/PCF-Translator-1.3.10-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.10.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.10/PCF-Translator-Setup-1.3.10.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.11-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.11/PCF-Translator-1.3.11-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.11.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.11/PCF-Translator-Setup-1.3.11.exe) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-2-dark.svg"><img src="images/art-step-2-light.svg" alt="Step 2" width="30" align="absmiddle"></picture> **Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -440,6 +440,13 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 
 Newest first. You don’t need to do anything: the app offers each update by itself.
 
+**Version 1.3.11**
+- 🆕 **A new translator, Gemma:** it translates more accurately, and you can choose it in Settings. If it is slow or busy, the app switches to Qwen and then to Google Translate by itself, so lines never stop.
+- 🆕 **Quick switch in the lecture window:** change the translator or the language without leaving the lecture.
+- 🆕 **Calmer to read:** two new colour themes, *Dim* and *Paper*, and a gentler reading layout. New animations come with a *Lively* or *Minimal* setting, and the app turns them down by itself when your battery is low.
+- 🛠️ **A clearer weak-connection notice:** it says what is wrong in plain words, then disappears after ten seconds.
+- 🛠️ **“Back to the latest line” works reliably,** and a small notice tells you when the transcript is running behind.
+
 **Version 1.3.10**
 - 🆕 **Connection check:** a small signal icon beside the red recording pill shows how good your internet is. It stays quiet and green when all is well, and stands out only when the connection is weak. Hover over it for the details, and press *Test again* to check before a lecture.
 - 🆕 **Lighter live audio on a slow connection:** the app now sends Opus audio at 24 kbps, about a tenth of the data, so live text keeps flowing on a weak network. The saved recording keeps its full quality. You can change this in *Settings → Recording and files → Live audio on a slow connection*.
@@ -452,17 +459,17 @@ Newest first. You don’t need to do anything: the app offers each update by its
 - 🔔 **Gemini key reminder:** if no Gemini key is saved, a notice explains it is needed for summaries and the week in review, links to Google’s free key page and takes you to the box where you paste it.
 - 🛠️ Fewer unnecessary writes to your disk, and the *Speaker identification* and *Fast translate* buttons now show one hint instead of two.
 
+<details>
+<summary><b>Earlier versions</b></summary>
+
+<br>
+
 **Version 1.3.8**
 - 🆕 **Back up your lectures:** *Transcripts → Back up & restore…* saves your lectures in **one .zip file**, sorted by semester, then course, then date. You choose what goes in (with or without the audio), and the app checks the file before saying it is done. The same window **brings lectures back**, on this or another computer (Mac or Windows), and never overwrites anything without asking.
 - 🆕 **Automatic weekly backup** (on by default): once a week, while the app is open, it saves your text, notes and summaries (never the recordings or your keys). One file per semester; each week’s file replaces the last, and when a semester ends its final copy is kept and the next semester starts a new file. You can switch it off or change the folder in the same window.
 - 🆕 **Send feedback:** *Settings → Send feedback…* is one box for a problem or an idea. The app adds the recent log (with personal details and keys removed) so the problem is easier to find.
 - 🛠️ Adding a lecture, re-running one and backing up now wait for each other, so a backup never copies a lecture that is still being written.
 - 📖 New guides on this page: the week in review for beginners, backups, and how to report a problem.
-
-<details>
-<summary><b>Earlier versions</b></summary>
-
-<br>
 
 **Version 1.3.7**
 - 🆕 **Detailed study notes:** each lecture summary is now full study notes, organised by topic, with sub-points, the professor’s examples and quotations, “Test yourself” questions and a glossary. Latin, Greek, Hebrew, German, French and Italian terms are kept in the original. A 1½-hour lecture is covered from start to finish. Prefer the short version? Settings → *Lecture summaries*.
