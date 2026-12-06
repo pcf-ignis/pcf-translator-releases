@@ -6,9 +6,9 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.13/PCF-Translator-1.3.13-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.13/PCF-Translator-Setup-1.3.13.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.0/PCF-Translator-1.4.0-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.0/PCF-Translator-Setup-1.4.0.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
-<sub>Free and open source · MIT License · Updates itself</sub>
+<sub>Free for noncommercial use · PolyForm Noncommercial License · Updates itself</sub>
 
 <sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#main-screen">Main screen</a> · <a href="#weak-connection">Weak internet</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#why-pcf">Your choices</a> · <a href="#under-the-hood">Under the hood</a></sub>
 
@@ -42,8 +42,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.13-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.13/PCF-Translator-1.3.13-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.13.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.13/PCF-Translator-Setup-1.3.13.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.4.0-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.0/PCF-Translator-1.4.0-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.4.0.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.0/PCF-Translator-Setup-1.4.0.exe) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-2-dark.svg"><img src="images/art-step-2-light.svg" alt="Step 2" width="30" align="absmiddle"></picture> **Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -440,6 +440,9 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 
 Newest first. You don’t need to do anything: the app offers each update by itself.
 
+**Version 1.4.0**
+- 🔧 **A new license:** from this version the app is free for noncommercial use (study, teaching, schools, churches, charities, personal use) under the PolyForm Noncommercial License. It may not be sold or used in a paid product or service. Nothing changes for you as a student; earlier versions stay under the MIT License.
+
 **Version 1.3.13**
 - 🆕 **A warning before your credit runs out:** at US$5 and US$1 a short message tells you about how many hours of lectures are left, and closes by itself after 3 seconds (or press OK). At US$0 you can add your AssemblyAI key right there.
 - 🆕 **“Speak up in class” never stalls:** it now hands over to the next translator, just like the lecture does.
@@ -452,17 +455,17 @@ Newest first. You don’t need to do anything: the app offers each update by its
 - 🛠️ **Your lectures are saved more safely:** lines reach your computer every few seconds, never twice, and a warning stays on screen if something can’t be saved.
 - 🛠️ **Better translations:** your course’s glossary now works for every language and for Google Translate, and a translation is never left blank.
 
+<details>
+<summary><b>Earlier versions</b></summary>
+
+<br>
+
 **Version 1.3.11**
 - 🆕 **A new translator, Gemma:** it translates more accurately, and you can choose it in Settings. If it is slow or busy, the app switches to Qwen and then to Google Translate by itself, so lines never stop.
 - 🆕 **Quick switch in the lecture window:** change the translator or the language without leaving the lecture.
 - 🆕 **Calmer to read:** two new colour themes, *Dim* and *Paper*, and a gentler reading layout. New animations come with a *Lively* or *Minimal* setting, and the app turns them down by itself when your battery is low.
 - 🛠️ **A clearer weak-connection notice:** it says what is wrong in plain words, then disappears after ten seconds.
 - 🛠️ **“Back to the latest line” works reliably,** and a small notice tells you when the transcript is running behind.
-
-<details>
-<summary><b>Earlier versions</b></summary>
-
-<br>
 
 **Version 1.3.10**
 - 🆕 **Connection check:** a small signal icon beside the red recording pill shows how good your internet is. It stays quiet and green when all is well, and stands out only when the connection is weak. Hover over it for the details, and press *Test again* to check before a lecture.
@@ -539,7 +542,7 @@ PCF Translator is built for one job, **a lecture in Italian with Latin, Greek an
 - **You choose who translates.** Gemma for the most accurate English, Qwen for speed, Google Translate for free. Under *Advanced* you can even type the name of another AI model, or connect your own service (OpenAI, Claude, Mistral, or a model on your own computer).
 - **You choose what happens when one fails.** If a translator is slow or busy, the next one takes the line within seconds, so the page never stalls ([how it works, with test results](#under-the-hood)).
 - **You teach it your course.** A list of names and Latin terms to listen for, and the English you want for each, saved per course.
-- **You keep it.** Free, open source (MIT), no account with us. Your transcripts are ordinary files on your computer, and you pay the listening and translation services directly, about **US$0.32 for an hour of lecture**, after their free credit.
+- **You keep it.** Free for study, teaching and other noncommercial use, no account with us. Your transcripts are ordinary files on your computer, and you pay the listening and translation services directly, about **US$0.32 for an hour of lecture**, after their free credit.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
 
@@ -792,7 +795,7 @@ The app **counts what you spend** and warns you before your credit runs out. See
 - **Windows:** downloads only the parts that changed, then asks to restart.
 - **Mac:** downloads the new installer, **checks it against the fingerprint (checksum) published here**, and opens it only if they match.
 - **The installers aren't signed** with a paid Apple or Microsoft certificate. That's why your computer asks once whether you trust the app (see *If your computer blocks the installer* above).
-- **The app is open source** under the MIT License.
+- **The app is free for noncommercial use** under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). You may use it to study and teach, in a school, church or charity, and for yourself; you may change it for those uses. You may **not** sell it, or use it in a paid product or service. Versions up to 1.3.13 were released under the MIT License and stay under it. The name “PCF Translator” and the college crest are not licensed.
 
 </details>
 
@@ -853,5 +856,5 @@ In short: the desktop app is the foundation, the design makes a phone version **
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
 
 <div align="center">
-<sub>Free software under the MIT License</sub>
+<sub>Free for noncommercial use · PolyForm Noncommercial License</sub>
 </div>
