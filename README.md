@@ -6,11 +6,11 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.12/PCF-Translator-1.3.12-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.12/PCF-Translator-Setup-1.3.12.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.13/PCF-Translator-1.3.13-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.13/PCF-Translator-Setup-1.3.13.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free and open source · MIT License · Updates itself</sub>
 
-<sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#main-screen">Main screen</a> · <a href="#weak-connection">Weak internet</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#under-the-hood">Under the hood</a></sub>
+<sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#main-screen">Main screen</a> · <a href="#weak-connection">Weak internet</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#why-pcf">Your choices</a> · <a href="#under-the-hood">Under the hood</a></sub>
 
 </div>
 
@@ -42,8 +42,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.12-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.12/PCF-Translator-1.3.12-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.12.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.12/PCF-Translator-Setup-1.3.12.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.3.13-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.13/PCF-Translator-1.3.13-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.3.13.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.3.13/PCF-Translator-Setup-1.3.13.exe) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-2-dark.svg"><img src="images/art-step-2-light.svg" alt="Step 2" width="30" align="absmiddle"></picture> **Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -440,6 +440,13 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 
 Newest first. You don’t need to do anything: the app offers each update by itself.
 
+**Version 1.3.13**
+- 🆕 **A warning before your credit runs out:** at US$5 and US$1 a short message tells you about how many hours of lectures are left, and closes by itself after 3 seconds (or press OK). At US$0 you can add your AssemblyAI key right there.
+- 🆕 **“Speak up in class” never stalls:** it now hands over to the next translator, just like the lecture does.
+- 🛠️ **A busy translator no longer slows your lines:** when Gemma or Qwen says it is busy, the app moves on at once and tries it again when it is ready. A translation that changes a number (451 turning into 1451) is now caught and redone.
+- 🛠️ **Clearer Settings:** the listening choices say what they do and what they cost, in plain words, and the technical names are in a fold-out.
+- 🛠️ **Sturdier *Improve with context*:** a badly formed answer from the AI no longer loses the whole batch.
+
 **Version 1.3.12**
 - 🛠️ **The connection signal works again:** the small signal icon and the weak-internet notice had stopped in 1.3.11.
 - 🛠️ **Your lectures are saved more safely:** lines reach your computer every few seconds, never twice, and a warning stays on screen if something can’t be saved.
@@ -452,17 +459,17 @@ Newest first. You don’t need to do anything: the app offers each update by its
 - 🛠️ **A clearer weak-connection notice:** it says what is wrong in plain words, then disappears after ten seconds.
 - 🛠️ **“Back to the latest line” works reliably,** and a small notice tells you when the transcript is running behind.
 
+<details>
+<summary><b>Earlier versions</b></summary>
+
+<br>
+
 **Version 1.3.10**
 - 🆕 **Connection check:** a small signal icon beside the red recording pill shows how good your internet is. It stays quiet and green when all is well, and stands out only when the connection is weak. Hover over it for the details, and press *Test again* to check before a lecture.
 - 🆕 **Lighter live audio on a slow connection:** the app now sends Opus audio at 24 kbps, about a tenth of the data, so live text keeps flowing on a weak network. The saved recording keeps its full quality. You can change this in *Settings → Recording and files → Live audio on a slow connection*.
 - 🆕 **Classes that were not held:** in *The week in review*, a class with no recording can be marked *No class* (holiday, lecturer away), or you can add a classmate’s recording or transcript right from the list.
 - 📖 **New guides on this page:** *The main screen, button by button*, *If your internet is weak* (what the app does by itself, and how to choose the live audio format), and a fuller explanation of the two listening services.
 - 🛠️ **Updates are more reliable:** the update window now shows what is new, and a Mac that cannot check for an update (error 403) tries again later by itself.
-
-<details>
-<summary><b>Earlier versions</b></summary>
-
-<br>
 
 **Version 1.3.9**
 - 🔧 **Security update:** safer update and connection components, extra protection so that nothing hidden inside a lecture’s text or a file from a classmate can run inside the app, and web pages or pictures that carry scripts are now downloaded instead of opened in the app. Your keys stay in the Keychain / Windows login store as before.
@@ -517,6 +524,22 @@ Newest first. You don’t need to do anything: the app offers each update by its
 </details>
 
 <sub>🆕 new · 🛠️ made better · 🔧 behind the scenes</sub>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="why-pcf"></a>
+
+## 🎛️ Your lecture, your choices
+
+PCF Translator is built for one job, **a lecture in Italian with Latin, Greek and theology in it**, and it lets you decide how that job is done.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-choices-dark.svg"><img src="images/art-choices-light.svg" alt="The choices: a listening engine, a translator, and your own words and settings." width="830"></picture></p>
+
+- **You choose who listens.** AssemblyAI STT-3.7 is best with Latin and names; Speechmatics Melia 1 costs less and covers more languages. Switch any time in *Settings*, even between two lectures of the same day.
+- **You choose who translates.** Gemma for the most accurate English, Qwen for speed, Google Translate for free. Under *Advanced* you can even type the name of another AI model, or connect your own service (OpenAI, Claude, Mistral, or a model on your own computer).
+- **You choose what happens when one fails.** If a translator is slow or busy, the next one takes the line within seconds, so the page never stalls ([how it works, with test results](#under-the-hood)).
+- **You teach it your course.** A list of names and Latin terms to listen for, and the English you want for each, saved per course.
+- **You keep it.** Free, open source (MIT), no account with us. Your transcripts are ordinary files on your computer, and you pay the listening and translation services directly, about **US$0.32 for an hour of lecture**, after their free credit.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
 
@@ -632,33 +655,74 @@ Your permanent keys never leave your computer. The app’s window only ever rece
 </details>
 
 <details>
-<summary><b>🌍 Translation: Google Translate or Qwen</b></summary>
+<summary><b>🌍 Translation: Gemma, Qwen or Google Translate</b></summary>
 
 <br>
 
-| | **Google Translate** | **Qwen** (AI translator) |
-|---|---|---|
-| Cost | Free | About 1–2 US cents per lecture |
-| Account | None | AssemblyAI account with **added credit** (the free welcome credit doesn’t cover it) |
-| What it is | The same free service behind translate.google.com | An AI language model, run through your AssemblyAI account |
-| How it translates | Each line **on its own**, by pattern matching | Reads each line **as a piece of a lecture**, and is told which language the line is in |
-| Names and special words | Can mangle them (a name may be “translated” like an ordinary word) | Follows your **course glossary** (*Listening help for each course*): you set the English for a name or a Latin term, and it uses that every time |
-| Wording | Quick and literal; can sound stiff | Usually more natural and easier to read |
-| Mixed languages | Handles a line in one language well; a line that mixes Italian and Latin can come out confused | Copes better with Italian lectures that quote Latin, Greek or English |
-| Reliability | Unofficial service: it may slow down or stop without notice | A paid service, so steadier; can fail if your credit runs out |
-| Privacy | Text is sent to Google | Text is sent to AssemblyAI (the service you already use for listening) |
+| | **Google Translate** | **Qwen** (fast AI) | **Gemma** (most accurate AI) |
+|---|---|---|---|
+| Cost | Free | About 1–2 US cents per lecture | About 2 US cents per lecture |
+| Account | None | AssemblyAI account with **added credit** (the free welcome credit doesn’t cover it) | The same |
+| What it is | The same free service behind translate.google.com | An AI language model (Qwen 3.5), run through your AssemblyAI account | A larger AI language model (Gemma 4 31B), run the same way |
+| How it translates | Each line **on its own**, by pattern matching | Reads each line **as a piece of a lecture**, and is told which language the line is in | The same, with more care |
+| Names and special words | Can mangle them; the app puts your glossary terms back afterwards | Follows your **course glossary** (*Listening help for each course*) most of the time | Follows it the most faithfully (6 of 6 in our test; Qwen 3 of 6) |
+| Wording | Quick and literal; can sound stiff | Usually natural and easy to read | The most natural and accurate of the three |
+| Speed (typical, one line) | About 0.1 s | About 0.3 s | About 0.6 s, with an occasional slow line |
+| Reliability | Unofficial service: it may slow down or stop without notice | A paid service, so steadier; can fail if your credit runs out | The same; sometimes busy, which is why the backup exists |
+| Privacy | Text is sent to Google | Text is sent to AssemblyAI (the service you already use for listening) | The same |
 
 **Which one is chosen for you?** The app picks a sensible partner for the listening service you choose:
 - **AssemblyAI STT-3.7** → **Qwen**, because the same account pays for both. (Until you add an AssemblyAI key, the app uses Google Translate.)
 - **Speechmatics Melia 1** → **Google Translate**, because it needs no extra account.
 
-You can change this at any time in *Settings → Translation*. A translator you picked yourself under *Advanced* is never overwritten.
+You can change this at any time in *Settings → Translation*, or from the quick menu in the lecture window. A translator you picked yourself under *Advanced* is never overwritten.
 
-**Rule of thumb:** use **Google Translate** to keep it free and simple, and **Qwen** when the lecture is full of names and technical terms and you want the English to read naturally.
+**Rule of thumb:** use **Google Translate** to keep it free and simple, **Qwen** when the lecture is full of names and technical terms and you want quick, natural English, and **Gemma** when accuracy matters most.
 
-Whichever you choose, **the other stands by as a backup**. If one stops working (Google busy, credit used up), the app switches by itself, so every line still gets translated.
+Whichever you choose, **the others stand by as backups**. If one is slow, busy or stops working, the app switches by itself, so every line still gets translated. [How that works, and how it did in our tests](#fallback).
 
 </details>
+
+<a id="fallback"></a>
+
+<details>
+<summary><b>🔀 When a translator is slow or busy: the automatic backup</b></summary>
+
+<br>
+
+An AI translator is a service on the internet, so now and then it is slow, busy or unreachable. A lecture can’t wait, so the app never depends on one translator.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-fallback-dark.svg"><img src="images/art-fallback-light.svg" alt="The translator chain, typical speed per translator, and a simulated lecture: no line was left untranslated, even during bursts of other traffic." width="830"></picture></p>
+
+**The order.** The translator you chose goes first, and the next ones stand behind it:
+
+| You chose | If it is slow or fails, the line goes to… |
+|---|---|
+| **Gemma** | Qwen, then Google Translate |
+| **Qwen** | Google Translate |
+| **Google Translate** | Qwen (when you have an AssemblyAI key) |
+
+**The rules** (the same in the lecture and in *Speak up in class*; you can turn the switching off in *Settings → Translation*)
+- **5 seconds per step.** A translator that has not answered in 5 seconds hands the line on. The last one in the chain is given up to 25 seconds, because nothing is left behind it.
+- **A busy translator is left alone for as long as it asks.** AssemblyAI limits how many requests a model accepts in a short time (about 20 to 25 within ten seconds) and says how long to wait. The app remembers that and skips the model at once, with no waiting and no “slow” warning, then goes back to it when the time is up. At most 2 requests per model run at the same time.
+- **A slow translator is rested.** After 2 slow or failed lines in a row it is left out for 2 minutes (6 hours if your account can’t use it), and a small notice says who is translating meanwhile.
+- **A bad answer is never saved.** An empty answer, a line that was only copied, or a **changed number** (for example *quattrocentocinquantuno* turned into 1451 instead of 451) gets one firmer retry, and then goes to Google Translate.
+- **You can see it.** A line translated by a backup says so, for example *Google Translate (instead of Gemma)*.
+
+**What the tests showed** (an invented 35-line lecture in Italian with Latin and Greek, through the real AssemblyAI service, December 2026):
+
+| | Result |
+|---|---|
+| Normal lecture, 35 lines | **0 lines left untranslated.** 34 by Gemma, 1 slow line passed to Qwen. Typical 1.0 s, slowest 5.3 s |
+| Worst case: bursts of other traffic on the same key (about 190 refused requests) | **0 lines left untranslated.** 17 by Gemma, 8 by Qwen, 10 by Google. Typical 0.8 s, slowest 3.5 s |
+| Quality of the 18 lines a backup translated in the worst case | 13 fine, 3 with a small slip (a word choice, or a glossary term missed), 2 wrong. One of those was a changed number, which the app now catches |
+| Accuracy of the translators themselves (1 to 5, scored blind) | Gemma 4.76, Qwen 4.32 |
+| Slowest single calls on a day with an unstable connection | Gemma 4 calls over 15 s (up to 43 s), Qwen none. On a stable day: none over 15 s |
+
+<sub>One invented lecture, one scorer (an AI), one run of each. It shows that the backup works, not exact numbers for every lecture. A backup translation is a little less accurate than Gemma’s, which is why Gemma stays first.</sub>
+
+</details>
+
 
 <details>
 <summary><b>🧠 The AI study features: Gemini, and a free backup</b></summary>
@@ -711,7 +775,7 @@ Nothing is sent to the app’s makers. There’s no account, tracking or adverti
 |---|---|
 | The app | Free |
 | Listening | US$0.30/hour (AssemblyAI) or US$0.20/hour (Speechmatics), after the free credit |
-| Translation | Free (Google) or about 1–2 cents per lecture (Qwen) |
+| Translation | Free (Google) or about 1–2 cents per lecture (Qwen, Gemma) |
 | Summaries and Ask AI | Free with your Gemini key, within Google’s daily allowance |
 | Re-transcribing a recording | About US$0.13–0.21 per hour |
 
