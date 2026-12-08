@@ -6,11 +6,11 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.0/PCF-Translator-1.4.0-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.0/PCF-Translator-Setup-1.4.0.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.1/PCF-Translator-1.4.1-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.1/PCF-Translator-Setup-1.4.1.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free for noncommercial use · PolyForm Noncommercial License · Updates itself</sub>
 
-<sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#main-screen">Main screen</a> · <a href="#weak-connection">Weak internet</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#why-pcf">Your choices</a> · <a href="#under-the-hood">Under the hood</a></sub>
+<sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#main-screen">Main screen</a> · <a href="#weak-connection">Weak internet</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#why-pcf">Your choices</a> · <a href="#bad-transcript">When a line goes wrong</a> · <a href="#under-the-hood">Under the hood</a></sub>
 
 </div>
 
@@ -42,8 +42,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.4.0-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.0/PCF-Translator-1.4.0-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.4.0.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.0/PCF-Translator-Setup-1.4.0.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.4.1-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.1/PCF-Translator-1.4.1-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.4.1.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.1/PCF-Translator-Setup-1.4.1.exe) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-2-dark.svg"><img src="images/art-step-2-light.svg" alt="Step 2" width="30" align="absmiddle"></picture> **Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -440,6 +440,13 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 
 Newest first. You don’t need to do anything: the app offers each update by itself.
 
+**Version 1.4.1**
+- 🆕 **Speechmatics, one language or mixed:** the lecture window’s language menu now offers Speechmatics for a lecture in one language (it uses your course’s words) or for a lecturer who mixes languages (Melia 1). One language is the default.
+- 🆕 **Azure Translator as a partner for Google Translate:** add your own free Azure key in *Settings → Translation*, and Azure and Google Translate stand in for each other when you listen with Speechmatics.
+- 🆕 **Any bigger AI model now has a safety net:** if it is busy or not available on your account, Qwen and then Google Translate take the line.
+- 🛠️ **Speechmatics is steadier:** “too many connections open” now waits and tries again instead of stopping the lecture, and a refused plan or language says so clearly. Recordings are sent to Speechmatics’ European servers.
+- 🔧 **Speechmatics prices:** the app now shows Speechmatics’ list prices; your real rate may be lower and can be changed under *Credit*.
+
 **Version 1.4.0**
 - 🔧 **A new license:** from this version the app is free for noncommercial use (study, teaching, schools, churches, charities, personal use) under the PolyForm Noncommercial License. It may not be sold or used in a paid product or service. Nothing changes for you as a student; earlier versions stay under the MIT License.
 
@@ -538,11 +545,37 @@ PCF Translator is built for one job, **a lecture in Italian with Latin, Greek an
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-choices-dark.svg"><img src="images/art-choices-light.svg" alt="The choices: a listening engine, a translator, and your own words and settings." width="830"></picture></p>
 
-- **You choose who listens.** AssemblyAI STT-3.7 is best with Latin and names; Speechmatics Melia 1 costs less and covers more languages. Switch any time in *Settings*, even between two lectures of the same day.
+- **You choose who listens.** AssemblyAI STT-3.7 is best with Latin and names; Speechmatics covers more languages, in one language or mixed. Switch any time in *Settings*, even between two lectures of the same day.
 - **You choose who translates.** Gemma for the most accurate English, Qwen for speed, Google Translate for free. Under *Advanced* you can even type the name of another AI model, or connect your own service (OpenAI, Claude, Mistral, or a model on your own computer).
 - **You choose what happens when one fails.** If a translator is slow or busy, the next one takes the line within seconds, so the page never stalls ([how it works, with test results](#under-the-hood)).
 - **You teach it your course.** A list of names and Latin terms to listen for, and the English you want for each, saved per course.
 - **You keep it.** Free for study, teaching and other noncommercial use, no account with us. Your transcripts are ordinary files on your computer, and you pay the listening and translation services directly, about **US$0.32 for an hour of lecture**, after their free credit.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
+
+<a id="bad-transcript"></a>
+
+## 🧠 When a line goes wrong: why an AI translator helps
+
+No listening service hears everything. A word that sounds like another, a half-heard name, a lecturer who swallows the end of a sentence: now and then the Italian on the left comes out **slightly wrong**, and a literal translation of a wrong sentence is a wrong sentence.
+
+This is where **Qwen and Gemma** earn their small cost, compared with Google Translate:
+
+- **Google Translate works word by word.** If the transcript makes no sense, the English makes no sense either, and nothing tells you that something is off.
+- **Qwen and Gemma read the line as part of a lecture.** They are told the language of the line and, if you filled in *Listening help for each course*, what the course is about and which names and terms to expect. That is often enough to land on the right meaning even when a word was misheard.
+- **On a line that really does not hold together, they sometimes say so.** After the translation they may add a short note: which phrase looks like a mistake, what it literally says, and what the lecturer probably meant. You then know to look at the Italian original instead of trusting the English.
+
+<p align="center"><img src="images/qwen-note.png" alt="The PCF Translator lecture screen. On the left, an Italian line from a real lecture whose last words were misheard. On the right, Qwen’s English, followed by a note saying that the phrase ‘non sa niente’ looks like an error, what it literally means, and what was probably meant." width="800"></p>
+
+<sub><b>A real example (Qwen).</b> The last words of the Italian line, “<i>che non sa niente</i>” (“who knows nothing”), make no sense as a question. Qwen translates what it was given, then adds a note: the phrase looks like an error or a typing slip, it literally means “knows nothing”, it was probably meant as something like “<i>non ha dritte</i>”, and the question is therefore a little nonsensical. The picture shows the real lecture text and Qwen’s real answer, taken from a saved lecture and shown in the app.</sub>
+
+**Be honest about what to expect.** These notes are not guaranteed: the AI adds one only on lines it finds clearly odd, and on most lines you will simply see a smooth translation. Treat a note as a **warning light**, not as the answer. Models can also be wrong about what was meant.
+
+**What to do when you see one**
+1. Read the Italian on the left. Does the sentence sound right?
+2. Listen again if you recorded the audio; the lecture’s recording is kept on your computer.
+3. Press the **↻** next to the line to translate it again, or the **pencil** to write the English yourself.
+4. After the lecture, *Improve with context* can fix clearly misheard words, using your course’s listening help. Every change is shown as old and new wording and can be undone.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/art-divider-dark.svg"><img src="images/art-divider-light.svg" alt="" width="830"></picture></p>
 
@@ -577,11 +610,11 @@ Your permanent keys never leave your computer. The app’s window only ever rece
 
 **ASR** (automatic speech recognition) is the technology that turns speech into text. The app works with two ASR services. Each person uses their own account and key.
 
-**At a glance:** **AssemblyAI STT-3.7** ⭐ is the recommended one; **Speechmatics Melia 1** 💰 is the cheapest. A full comparison table is at the end of this topic.
+**At a glance:** **AssemblyAI STT-3.7** ⭐ is the recommended one; **Speechmatics** 🌍 has the larger free credit and, with Melia 1, follows a lecturer who switches languages. A full comparison table is at the end of this topic.
 
 **Which one?**
 - **AssemblyAI STT-3.7** is the default. It handles Italian lectures with Latin quotations well, and its word list helps with names and theology terms.
-- **Speechmatics Melia 1** costs less and covers more languages. It's a good choice if you don't need the word list or the Qwen translator, and your internet is good.
+- **Speechmatics** covers more languages and gives a larger free credit. It listens in one language (the default) or follows a lecturer who mixes languages (Melia 1). It is a good choice if you don't need the AssemblyAI word list or the Qwen translator, and your internet is good.
 - An older engine, **Universal-3.6 Pro** ($0.45/hour), is still available under *Settings → Listening details*. It's the only one with an *Accuracy or speed* setting.
 
 #### 🅰️ AssemblyAI STT-3.7 Realtime, in more detail
@@ -619,9 +652,9 @@ Your permanent keys never leave your computer. The app’s window only ever rece
 
 **What it does well for lectures**
 - **More languages:** 55 and more, with automatic switching, which helps with lecturers who use German, French, Spanish or English in the same lecture.
-- **Lower price:** US$0.20 per hour, and a larger free credit: **US$100 for 12 months** (about 500 hours).
+- **A larger free credit** (the live price is Speechmatics’ list price, about US$0.40 per hour for Melia 1 and US$0.45 for one language; your own rate may be lower): **US$100 for 12 months**, about 250 hours at the list price.
 - **Speaker names** (optional), as with AssemblyAI, with a limit on how many speakers to expect.
-- **Writing a recording again** afterwards uses the same engine, about **US$0.13 per hour**.
+- **Writing a recording again** afterwards uses the same engine, about **US$0.24 per hour** (list price).
 
 **What to know**
 - **No “words to listen for” list yet.** Rare names and Latin terms are not helped in advance, so they can come out mis-spelled. Courses with many such words are better with AssemblyAI.
@@ -634,13 +667,13 @@ Your permanent keys never leave your computer. The app’s window only ever rece
 | | **AssemblyAI STT-3.7** | **Speechmatics Melia 1** |
 |---|---|---|
 | Best for | Italian lectures with Latin, names and theology terms | Many languages, lowest price |
-| Live price | US$0.30/hour | US$0.20/hour |
+| Live price | US$0.30/hour | About US$0.40/hour (list price) |
 | Free credit | US$50, once (about 160 hours) | US$100 for 12 months (about 500 hours) |
 | How text arrives | In **turns**, finished and punctuated | **Partial** words, joined into lines by the app |
 | Languages | 32, labelled on each line | 55+, followed automatically |
 | Words to listen for | ✅ up to 100, plus a course description | ❌ not yet |
 | Weak connection | ✅ **Opus 24 kbps** (about 23 kbps) | Full audio only (about 256 kbps) |
-| Re-transcribing a recording | Universal-3.5 Pro, about US$0.21/hour | Melia 1, about US$0.13/hour |
+| Re-transcribing a recording | Universal-3.5 Pro, about US$0.21/hour | Melia 1, about US$0.24/hour (list price) |
 | Default translator | Qwen (same account) | Google Translate (free) |
 
 <sub>Prices and free credit are the providers’ own and can change; check their sites. The app counts what you spend (*Settings → AssemblyAI credit*).</sub>
@@ -676,7 +709,7 @@ Your permanent keys never leave your computer. The app’s window only ever rece
 
 **Which one is chosen for you?** The app picks a sensible partner for the listening service you choose:
 - **AssemblyAI STT-3.7** → **Qwen**, because the same account pays for both. (Until you add an AssemblyAI key, the app uses Google Translate.)
-- **Speechmatics Melia 1** → **Google Translate**, because it needs no extra account.
+- **Speechmatics** → **Google Translate**, because it needs no extra account. With a free Azure Translator key added, Azure and Google Translate stand in for each other.
 
 You can change this at any time in *Settings → Translation*, or from the quick menu in the lecture window. A translator you picked yourself under *Advanced* is never overwritten.
 
@@ -701,9 +734,11 @@ An AI translator is a service on the internet, so now and then it is slow, busy 
 
 | You chose | If it is slow or fails, the line goes to… |
 |---|---|
-| **Gemma** | Qwen, then Google Translate |
+| **Gemma**, or any other bigger AI model you pick under *Advanced* (Claude, GPT, Gemini…) | Qwen, then Google Translate |
 | **Qwen** | Google Translate |
 | **Google Translate** | Qwen (when you have an AssemblyAI key) |
+
+Which AI models you may use is decided by AssemblyAI for your account. If the one you picked isn’t available to you, the line simply goes on to Qwen and then Google Translate.
 
 **The rules** (the same in the lecture and in *Speak up in class*; you can turn the switching off in *Settings → Translation*)
 - **5 seconds per step.** A translator that has not answered in 5 seconds hands the line on. The last one in the chain is given up to 25 seconds, because nothing is left behind it.
@@ -777,10 +812,10 @@ Nothing is sent to the app’s makers. There’s no account, tracking or adverti
 | Item | Cost |
 |---|---|
 | The app | Free |
-| Listening | US$0.30/hour (AssemblyAI) or US$0.20/hour (Speechmatics), after the free credit |
+| Listening | US$0.30/hour (AssemblyAI) or about US$0.40–0.45/hour (Speechmatics, list price), after the free credit |
 | Translation | Free (Google) or about 1–2 cents per lecture (Qwen, Gemma) |
 | Summaries and Ask AI | Free with your Gemini key, within Google’s daily allowance |
-| Re-transcribing a recording | About US$0.13–0.21 per hour |
+| Re-transcribing a recording | About US$0.21–0.24 per hour |
 
 The app **counts what you spend** and warns you before your credit runs out. See *Settings → AssemblyAI credit*.
 
