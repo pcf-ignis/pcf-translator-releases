@@ -6,11 +6,11 @@ The professor speaks, and you read every word with its English translation besid
 A free study aid for the Pontificio Collegio Filipino community.<br>
 <i>Through the contribution of PCF Ignis Batch</i>
 
-<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.1/PCF-Translator-1.4.1-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.1/PCF-Translator-Setup-1.4.1.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
+<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.2/PCF-Translator-1.4.2-universal.pkg"><img src="images/btn-mac.svg" width="230" alt="Download for macOS"></a>&nbsp;&nbsp;<a href="https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.2/PCF-Translator-Setup-1.4.2.exe"><img src="images/btn-win.svg" width="230" alt="Download for Windows"></a>
 
 <sub>Free for noncommercial use · PolyForm Noncommercial License · Updates itself</sub>
 
-<sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#main-screen">Main screen</a> · <a href="#weak-connection">Weak internet</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#why-pcf">Your choices</a> · <a href="#bad-transcript">When a line goes wrong</a> · <a href="#under-the-hood">Under the hood</a></sub>
+<sub><a href="#install">Install</a> · <a href="#first-steps">First steps</a> · <a href="#main-screen">Main screen</a> · <a href="#weak-connection">Weak internet</a> · <a href="#gap-filling">Gap filling</a> · <a href="#week-in-review">Week in review</a> · <a href="#backup">Back up</a> · <a href="#feedback">Feedback</a> · <a href="#whats-new">What’s new</a> · <a href="#why-pcf">Your choices</a> · <a href="#bad-transcript">When a line goes wrong</a> · <a href="#under-the-hood">Under the hood</a></sub>
 
 </div>
 
@@ -42,8 +42,8 @@ Your transcripts stay on your computer, and your keys are stored securely on it.
 
 | Your computer | Download this file |
 |---|---|
-| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.4.1-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.1/PCF-Translator-1.4.1-universal.pkg) |
-| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.4.1.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.1/PCF-Translator-Setup-1.4.1.exe) |
+| 🍎 Mac (Apple Silicon or Intel) | [**PCF-Translator-1.4.2-universal.pkg**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.2/PCF-Translator-1.4.2-universal.pkg) |
+| 🪟 Windows 10 / 11 | [**PCF-Translator-Setup-1.4.2.exe**](https://github.com/pcf-ignis/pcf-translator-releases/releases/download/v1.4.2/PCF-Translator-Setup-1.4.2.exe) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/art-step-2-dark.svg"><img src="images/art-step-2-light.svg" alt="Step 2" width="30" align="absmiddle"></picture> **Open it** and follow the installer.
 - **Mac:** Continue → Install → your Mac password → Close
@@ -130,7 +130,7 @@ New to the app? This is the first screen you see. Every button has a number, and
 | **4** | **Language** (*AssemblyAI · Auto*) | The language of the lecture, and the listening service you use. **Auto** follows a professor who moves between Italian, Latin and English. In a noisy room, or when the whole lecture is in one language, choose that language: the text is more accurate. |
 | **5** | **Speaker identification** | Adds who is speaking: *Professor*, *Student 1*… It is off by default, it costs a little extra per hour, and it is set before you press Start. It appears only if your listening service offers it. Hover over it to see the price. |
 | **6** | **Fast translate** | Sends each sentence to be translated the moment it ends, instead of waiting to gather two or three. Useful when the professor puts questions to students. Lines are shorter, so the English may be a little less exact. You can switch it on and off during a lecture. |
-| **7** | **Start** | Begins the lecture. The first time, your computer asks to allow the microphone: say yes. Once recording, Start turns grey and **Pause** and **Stop** become active. After a lecture ends, the button reads **New session**. |
+| **7** | **Start** | Begins the lecture. The first time, your computer asks to allow the microphone: say yes. Once recording, **Stop** takes Start’s place and **Pause** appears beside it. After a lecture ends, the same place reads **New**, with a slow gold glow: press it when the next lecture begins. |
 | **8** | **Settings** | Opens the side panel: your keys, microphone, languages, translation, backups and feedback. [First steps](#first-steps) says what to enter first. |
 | **9** | **Transcripts** | Your saved lectures, by course. Open one, search by a name or a word, rename it, move it to a course, or delete it (it waits in *Recently deleted* for 30 days). Here you also find **Add a lecture** (a recording or a transcript from a classmate) and **Back up & restore…**. |
 | **10** | **My notes** (**N**) | A notebook beside the transcript: write, add pictures or draw. Pressing **N** also stamps the time of the latest line, and you can click that time later to jump back to it. |
@@ -146,14 +146,14 @@ New to the app? This is the first screen you see. Every button has a number, and
 
 ### During a lecture
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ui-live-dark.svg"><img src="images/ui-live-light.svg" alt="The screen during a lecture: the red REC pill, the connection icon, Pause and Stop, a starred line, and a grey draft line at the bottom." width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ui-live-dark.svg"><img src="images/ui-live-light.svg" alt="The screen during a lecture: the red REC pill, the connection icon, Stop and Pause, a starred line, and a grey draft line at the bottom." width="830"></picture></p>
 
 | | What you see | What it means |
 |:-:|---|---|
 | **1** | **REC 12:41** and the moving bar | The lecture is being recorded, and the sound is reaching the app. The text *Listening* confirms the listening service is connected. |
 | **2** | **Connection icon** | Stays calm and green when all is well. See [If your internet is weak](#weak-connection). |
-| **3** | **Pause** (**P**) | Stops listening without ending the lecture, for a break. The button becomes **Resume**, which carries on in the same transcript and recording. |
-| **4** | **Stop** | Ends the lecture, after one question: *End this session?* (**Keep going** lets you change your mind). Everything is then saved: the transcript, the recording, your stars and your notes. |
+| **3** | **Stop** | In Start’s place. Ends the lecture, after one question: *End this session?* (**Keep going** lets you change your mind). Everything is then saved: the transcript, the recording, your stars and your notes. The button then becomes **New**. |
+| **4** | **Pause** (**P**) | Stops listening without ending the lecture, for a break. The button becomes **Resume**, which carries on in the same transcript and recording. |
 | **5** | ★ **Star** (**S**) | Marks an important line. **S** stars the latest line (press it again to remove the star). Hover over any line to see the star and a note button on its left. |
 | **6** | **Grey line** | What the professor is saying *right now*. It can change a little as the service hears more. |
 
@@ -232,9 +232,48 @@ The app also falls back to μ-law by itself if a computer cannot make Opus. **Sp
 - A line that is waiting to be **translated** shows *“No internet — will translate when the connection is back…”* and is translated as soon as the connection returns (the app waits up to 30 minutes for it). A translation that fails for another reason is retried.
 - The app tries to **reconnect every few seconds**, by itself. When it succeeds, *“Reconnected at 10:47”* is added.
 
-### 4. Filling the gaps afterwards
+- If the internet **seems fine but no text comes back** (the lecturer can clearly be heard, yet nothing appears for 30 seconds), the app reconnects by itself. It tries again after 30 seconds three times, then 45 seconds three times, then every minute, for as long as it lasts. The transcript gets one line when the text stops and one when it is back: *“No live text from 11:33 (the lecturer could be heard) — reconnecting”* and *“Live text back at 11:36”*. *(From version 1.4.2.)*
 
-The live text of the minutes **without internet cannot be sent later as it was spoken**, but nothing is lost: the sound was recorded on your computer. After you press **Stop**, the app sends those parts of the recording to the listening service and **writes the missing lines into the transcript, right where the gap was**. (It does this for parts of 15 seconds or longer.) Lines the service could not hear clearly are marked *unclear audio*, and re-checked from the recording in the same way.
+<a id="gap-filling"></a>
+
+### 4. Filling the gaps from the recording
+
+When the connection drops, the **live text** of those minutes is missing, but **the lecture itself is not lost**: the microphone keeps recording on your computer the whole time. The app uses that recording to write the missing lines and put them **back in their place in the transcript**. *(Automatic from version 1.4.2; before that, only once right after you pressed Stop.)*
+
+**When it fills a gap. You don’t have to do anything:**
+
+| When | What happens |
+|---|---|
+| **During the lecture**, about 45 seconds after the connection is back | The part without text is cut from the recording, transcribed and translated, and the lines appear in the live view right after *“Reconnected at …”*. |
+| **After you press Stop** | Any part not filled yet is filled when the lecture is saved. |
+| **Later, by itself** | A few minutes after the app opens, every 30 minutes, and when the internet comes back, the app looks through **all your saved lectures** for parts without text and fills them, oldest first. This also completes lectures recorded before 1.4.2. |
+
+**What you will see in the transcript:**
+
+```
+— Connection lost at 10:34:03 —
+— Reconnected at 10:34:19 — 0:15 without live transcription —
+— Filled from the recording: 3 lines (10:34–10:34) —
+[10:34:05] (it) …the lines that were missing…
+→ …and their translation…
+```
+
+The filled lines carry their real time and come right after the *“Filled from the recording”* line (in the app they are also shaded), so you can always tell them apart from the live text. A short message tells you when lines were added. Separately, live lines the service could not hear clearly are marked *unclear audio* and re-checked from the recording in the same way after the lecture.
+
+**How it finds the right place.** The recording is not always exactly as long as the clock says (a short pause, a restart), so the app does not rely on the time alone. It looks for the **last line heard before the gap and the first one after it** inside the recording, and keeps only the new words in between. If it cannot recognise where the gap is, it leaves that part as it is rather than put lines in the wrong place.
+
+**What it fills, and what it doesn’t:**
+- Parts of **15 seconds or longer**, up to 30 minutes each.
+- Each part is **filled only once**. The *“Filled from the recording”* line marks it done.
+- **Not** while you are paused: the recording stops too, so there is nothing to fill.
+- **Not** a lecture you already re-transcribed in full (*More → Re-transcribe recording…*): that copy already has the missing part.
+- Older lectures are **not** filled while you are recording one: the app waits until the lecture is over.
+
+**What it costs.** Filling uses the same listening service as the live text, on the recording: about **US$0.0035 a minute** with AssemblyAI (a 3-minute gap costs about one cent). Filling older lectures by itself is limited to **US$0.50 a day**, and it waits when your credit is low. If a lecture can’t be filled, the app tries again after an hour, then six hours, then a day, and then stops trying.
+
+**Your choices:**
+- **Turn it off:** *Settings → Listening → Fill parts without live text from the recording automatically.*
+- **Fill one lecture by hand:** open it and choose *More → Fill missing parts from the recording…* (shown only when the lecture has a part to fill). The app tells you the minutes and the cost first.
 
 > [!TIP]
 > For an important lecture on a weak network, a cable or your phone’s hotspot placed near the window is worth more than any setting. And you can always keep going: the recording is safe, and the text is completed afterwards.
@@ -439,6 +478,19 @@ PCF Translator checks for a new version once a day and offers it to you. To chec
 ## 🆕 What’s new
 
 Newest first. You don’t need to do anything: the app offers each update by itself.
+
+**Version 1.4.2**
+- 🆕 **The app learns each course’s words from your own lectures:** after a summary, or after *Improve* corrects misheard words, the course’s rare names, Latin and technical terms are added to its word list, so the next lecture hears them better. See and remove them in *Settings → Listening → Listening help for each course*.
+- 🆕 **AI prompt guide in your exports:** a PDF or text export can start with a short guide telling NotebookLM, Gemini or Claude that it is a live transcript that may mishear names and Latin, with your course’s vocabulary, so the AI can recognise misheard words. Leave *AI prompt guide* unticked in the print window when you print on paper; the app remembers your choice.
+- 🆕 **Every lecture starts with a hint about the subject:** a course without a description of its own now tells the listening engine it is a lecture in theology, philosophy, Scripture or canon law, and a starter word list is chosen from the course’s name.
+- 🆕 **Parts lost to a weak connection are filled in by themselves:** the lecture is always recorded on your computer, so the minutes without live text are now transcribed from the recording and put in their place, during the lecture as soon as the connection is back, or later. Older lectures with missing parts are filled automatically too (at most US$0.50 a day; turn it off in *Settings → Listening*). A *Fill missing parts from the recording* option is in *More*.
+- 🆕 **Better list of things to do:** after each summary the app reads the lecture again just for assignments, readings and deadlines, and shows the lecturer’s own words beside each task. Older lectures get their task lists filled in, and *Check again for tasks* is under each summary.
+- ⚙️ **Economy audio switches back:** the lighter live audio used on a weak connection now returns to full quality once the connection has been steady for 5 minutes, instead of staying on for the rest of the lecture.
+- 🎄 **Breaks, and a dot for missed classes:** in *The week in review → More → Classes without a recording*, **Mark a break** takes a whole range of days off the list in one step (Christmas, a week away), with a name and an **Undo**. The small dot on **More** now lights up when a class has no recording, so you notice it.
+- ⚙️ **A shorter bar at the top:** Start and Stop now share one place. During a lecture you see only **Stop** and **Pause**; before a lecture only **Start**; after one, **New**, with a slow glow that stops when the window is hidden or the computer is saving battery.
+- 🔧 **Gap filling tested on a bad connection:** we ran the filling through 60 simulated lectures with drops, stalls and restarts, including several close together. Every missing stretch of 15 seconds or more was found and filled, with each line at the right time and none twice. The fixes: sentences at the edge of a gap are no longer lost, filled lines are timed correctly, neighbouring gaps no longer overlap, and a line cut off at the moment the connection dropped is now filled too. Real speech may be worded a little differently than in the test.
+- 🔧 **Live text that stops coming:** if the lecturer can be heard but no text comes back for 30 seconds, the app reconnects by itself (and keeps trying every 30–60 seconds while it lasts), marks the stretch in the transcript, and fills it from the recording.
+- 🔧 Times in summaries always point to a real moment of the lecture.
 
 **Version 1.4.1**
 - 🆕 **Speechmatics, one language or mixed:** the lecture window’s language menu now offers Speechmatics for a lecture in one language (it uses your course’s words) or for a lecturer who mixes languages (Melia 1). One language is the default.
